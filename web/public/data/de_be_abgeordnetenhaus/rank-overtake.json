@@ -58,18 +58,18 @@
       "higher_share": 4.245277683241868,
       "lower_party_id": "dawum:party:3",
       "lower_party_name": "FDP",
-      "lower_share": 2.985837099108096,
-      "gap_points": 1.2594405841337721,
+      "lower_share": 2.9858370991080965,
+      "gap_points": 1.2594405841337717,
       "overtake_probability": 0.2325
     },
     {
       "higher_party_id": "dawum:party:3",
       "higher_party_name": "FDP",
-      "higher_share": 2.985837099108096,
+      "higher_share": 2.9858370991080965,
       "lower_party_id": "dawum:party:18",
       "lower_party_name": "Volt",
       "lower_share": 2.0,
-      "gap_points": 0.985837099108096,
+      "gap_points": 0.9858370991080965,
       "overtake_probability": 0.37
     }
   ]

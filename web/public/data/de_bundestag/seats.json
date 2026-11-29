@@ -4,15 +4,15 @@
   "seats": {
     "dawum:party:7": 201,
     "dawum:party:1": 145,
-    "dawum:party:4": 110,
-    "dawum:party:2": 99,
+    "dawum:party:4": 109,
+    "dawum:party:2": 100,
     "dawum:party:5": 75
   },
   "seats_by_name": {
     "AfD": 201,
     "CDU/CSU": 145,
-    "Grüne": 110,
-    "SPD": 99,
+    "Grüne": 109,
+    "SPD": 100,
     "Linke": 75
   },
   "reason": null

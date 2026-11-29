@@ -1,6 +1,6 @@
 {
   "parliament_id": "de_be_abgeordnetenhaus",
-  "as_of": "2026-11-28",
+  "as_of": "2026-11-29",
   "parties": [
     {
       "parliament_id": "de_be_abgeordnetenhaus",
@@ -60,7 +60,7 @@
       "parliament_id": "de_be_abgeordnetenhaus",
       "party_id": "dawum:party:3",
       "party_name": "FDP",
-      "average_share": 2.985837099108096,
+      "average_share": 2.9858370991080965,
       "n_surveys": 23,
       "swing": null,
       "trend_share": 2.9952204332350303
