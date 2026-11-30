@@ -1,6 +1,6 @@
 {
   "parliament_id": "de_mv_landtag",
-  "as_of": "2026-11-29",
+  "as_of": "2026-11-30",
   "parties": [
     {
       "parliament_id": "de_mv_landtag",
@@ -15,7 +15,7 @@
       "parliament_id": "de_mv_landtag",
       "party_id": "dawum:party:2",
       "party_name": "SPD",
-      "average_share": 32.5985647003519,
+      "average_share": 32.59856470035189,
       "n_surveys": 16,
       "swing": null,
       "trend_share": 32.0
@@ -24,7 +24,7 @@
       "parliament_id": "de_mv_landtag",
       "party_id": "dawum:party:5",
       "party_name": "Linke",
-      "average_share": 9.546270833579301,
+      "average_share": 9.5462708335793,
       "n_surveys": 16,
       "swing": null,
       "trend_share": 9.0
@@ -42,7 +42,7 @@
       "parliament_id": "de_mv_landtag",
       "party_id": "dawum:party:4",
       "party_name": "Grüne",
-      "average_share": 5.055520227359842,
+      "average_share": 5.055520227359841,
       "n_surveys": 16,
       "swing": null,
       "trend_share": 5.0

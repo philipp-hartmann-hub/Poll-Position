@@ -38,18 +38,18 @@
       "higher_share": 15.374092970388347,
       "lower_party_id": "dawum:party:2",
       "lower_party_name": "SPD",
-      "lower_share": 12.152209798444584,
-      "gap_points": 3.2218831719437624,
+      "lower_share": 12.152209798444586,
+      "gap_points": 3.2218831719437606,
       "overtake_probability": 0.065
     },
     {
       "higher_party_id": "dawum:party:2",
       "higher_party_name": "SPD",
-      "higher_share": 12.152209798444584,
+      "higher_share": 12.152209798444586,
       "lower_party_id": "dawum:party:23",
       "lower_party_name": "BSW",
       "lower_share": 4.245277683241868,
-      "gap_points": 7.906932115202716,
+      "gap_points": 7.906932115202718,
       "overtake_probability": 0.0
     },
     {
@@ -58,18 +58,18 @@
       "higher_share": 4.245277683241868,
       "lower_party_id": "dawum:party:3",
       "lower_party_name": "FDP",
-      "lower_share": 2.9858370991080965,
-      "gap_points": 1.2594405841337717,
+      "lower_share": 2.985837099108096,
+      "gap_points": 1.2594405841337721,
       "overtake_probability": 0.2325
     },
     {
       "higher_party_id": "dawum:party:3",
       "higher_party_name": "FDP",
-      "higher_share": 2.9858370991080965,
+      "higher_share": 2.985837099108096,
       "lower_party_id": "dawum:party:18",
       "lower_party_name": "Volt",
       "lower_share": 2.0,
-      "gap_points": 0.9858370991080965,
+      "gap_points": 0.985837099108096,
       "overtake_probability": 0.37
     }
   ]
