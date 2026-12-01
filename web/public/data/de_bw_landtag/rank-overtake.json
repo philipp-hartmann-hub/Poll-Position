@@ -18,18 +18,18 @@
       "higher_share": 23.00058201397199,
       "lower_party_id": "dawum:party:7",
       "lower_party_name": "AfD",
-      "lower_share": 22.999639963190205,
-      "gap_points": 0.0009420507817843315,
+      "lower_share": 22.99963996319021,
+      "gap_points": 0.0009420507817807788,
       "overtake_probability": 0.4575
     },
     {
       "higher_party_id": "dawum:party:7",
       "higher_party_name": "AfD",
-      "higher_share": 22.999639963190205,
+      "higher_share": 22.99963996319021,
       "lower_party_id": "dawum:party:2",
       "lower_party_name": "SPD",
       "lower_share": 6.999927696623883,
-      "gap_points": 15.999712266566323,
+      "gap_points": 15.999712266566327,
       "overtake_probability": 0.0
     },
     {

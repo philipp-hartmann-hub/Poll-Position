@@ -1,6 +1,6 @@
 {
   "parliament_id": "de_nw_landtag",
-  "as_of": "2026-11-30",
+  "as_of": "2026-12-01",
   "parties": [
     {
       "parliament_id": "de_nw_landtag",
@@ -15,7 +15,7 @@
       "parliament_id": "de_nw_landtag",
       "party_id": "dawum:party:7",
       "party_name": "AfD",
-      "average_share": 18.686014270668647,
+      "average_share": 18.686014270668643,
       "n_surveys": 7,
       "swing": null,
       "trend_share": 18.0
@@ -24,7 +24,7 @@
       "parliament_id": "de_nw_landtag",
       "party_id": "dawum:party:4",
       "party_name": "Grüne",
-      "average_share": 16.88235968811675,
+      "average_share": 16.882359688116747,
       "n_surveys": 7,
       "swing": null,
       "trend_share": 17.0
@@ -33,7 +33,7 @@
       "parliament_id": "de_nw_landtag",
       "party_id": "dawum:party:2",
       "party_name": "SPD",
-      "average_share": 16.23284515014674,
+      "average_share": 16.232845150146737,
       "n_surveys": 7,
       "swing": null,
       "trend_share": 16.0
@@ -42,7 +42,7 @@
       "parliament_id": "de_nw_landtag",
       "party_id": "dawum:party:5",
       "party_name": "Linke",
-      "average_share": 7.5409342630251075,
+      "average_share": 7.540934263025107,
       "n_surveys": 7,
       "swing": null,
       "trend_share": 7.0
@@ -51,7 +51,7 @@
       "parliament_id": "de_nw_landtag",
       "party_id": "dawum:party:3",
       "party_name": "FDP",
-      "average_share": 3.1659742500241883,
+      "average_share": 3.165974250024188,
       "n_surveys": 7,
       "swing": null,
       "trend_share": 3.0
