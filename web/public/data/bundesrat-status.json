@@ -78,7 +78,7 @@
             "de:linke",
             "de:spd"
           ],
-          "seats": 74,
+          "seats": 75,
           "is_minimal_winning": true
         },
         {
@@ -88,7 +88,7 @@
             "de:gruene",
             "de:spd"
           ],
-          "seats": 70,
+          "seats": 69,
           "is_minimal_winning": true
         }
       ]

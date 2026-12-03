@@ -2,18 +2,18 @@
   "parliament_id": "de_be_abgeordnetenhaus",
   "total_seats": 130,
   "seats": {
-    "dawum:party:5": 33,
-    "dawum:party:101": 29,
+    "dawum:party:5": 34,
+    "dawum:party:101": 28,
     "dawum:party:7": 27,
-    "dawum:party:4": 23,
-    "dawum:party:2": 18
+    "dawum:party:4": 24,
+    "dawum:party:2": 17
   },
   "seats_by_name": {
-    "Linke": 33,
-    "CDU": 29,
+    "Linke": 34,
+    "CDU": 28,
     "AfD": 27,
-    "Grüne": 23,
-    "SPD": 18
+    "Grüne": 24,
+    "SPD": 17
   },
   "reason": null
 }

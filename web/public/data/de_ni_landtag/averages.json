@@ -1,12 +1,12 @@
 {
   "parliament_id": "de_ni_landtag",
-  "as_of": "2026-12-01",
+  "as_of": "2026-12-03",
   "parties": [
     {
       "parliament_id": "de_ni_landtag",
       "party_id": "dawum:party:2",
       "party_name": "SPD",
-      "average_share": 26.971653307002274,
+      "average_share": 26.971653307002278,
       "n_surveys": 4,
       "swing": null,
       "trend_share": 27.0
@@ -33,7 +33,7 @@
       "parliament_id": "de_ni_landtag",
       "party_id": "dawum:party:4",
       "party_name": "Grüne",
-      "average_share": 14.999914658196193,
+      "average_share": 14.999914658196195,
       "n_surveys": 4,
       "swing": null,
       "trend_share": 15.0
@@ -60,7 +60,7 @@
       "parliament_id": "de_ni_landtag",
       "party_id": "dawum:party:23",
       "party_name": "BSW",
-      "average_share": 2.9999999999999996,
+      "average_share": 3.0,
       "n_surveys": 2,
       "swing": null,
       "trend_share": 3.0

@@ -3,14 +3,14 @@
   "n_simulations": 200,
   "n_deadlock": 0,
   "mean_seats": {
-    "dawum:party:101": 28.755,
-    "dawum:party:18": 0.55,
-    "dawum:party:2": 18.115,
-    "dawum:party:23": 1.575,
-    "dawum:party:3": 0.04,
-    "dawum:party:4": 22.88,
-    "dawum:party:5": 32.0,
-    "dawum:party:7": 26.085,
+    "dawum:party:101": 27.2,
+    "dawum:party:18": 0.605,
+    "dawum:party:2": 16.885,
+    "dawum:party:23": 1.245,
+    "dawum:party:3": 0.035,
+    "dawum:party:4": 23.69,
+    "dawum:party:5": 33.73,
+    "dawum:party:7": 26.61,
     "de:sonstige": 0.0
   },
   "coalition_probabilities": [
@@ -20,8 +20,8 @@
         "de:gruene",
         "de:linke"
       ],
-      "majority_probability": 0.98,
-      "n_majority": 196,
+      "majority_probability": 0.99,
+      "n_majority": 198,
       "n_simulations": 200
     },
     {
@@ -30,8 +30,8 @@
         "de:spd",
         "de:gruene"
       ],
-      "majority_probability": 0.88,
-      "n_majority": 176,
+      "majority_probability": 0.775,
+      "n_majority": 155,
       "n_simulations": 200
     },
     {
@@ -41,19 +41,8 @@
         "de:bsw",
         "de:gruene"
       ],
-      "majority_probability": 0.065,
-      "n_majority": 13,
-      "n_simulations": 200
-    },
-    {
-      "parties": [
-        "de:cdu",
-        "de:volt",
-        "de:spd",
-        "de:gruene"
-      ],
-      "majority_probability": 0.025,
-      "n_majority": 5,
+      "majority_probability": 0.115,
+      "n_majority": 23,
       "n_simulations": 200
     },
     {
@@ -74,12 +63,12 @@
     },
     {
       "party_id": "de:spd",
-      "probability": 0.995,
+      "probability": 0.94,
       "n_simulations_considered": 200
     },
     {
       "party_id": "de:linke",
-      "probability": 0.035,
+      "probability": 0.08,
       "n_simulations_considered": 200
     },
     {

@@ -1,69 +1,69 @@
 {
   "parliament_id": "de_be_abgeordnetenhaus",
-  "as_of": "2026-12-01",
+  "as_of": "2026-12-03",
   "parties": [
     {
       "parliament_id": "de_be_abgeordnetenhaus",
       "party_id": "dawum:party:5",
       "party_name": "Linke",
-      "average_share": 21.68335313385928,
-      "n_surveys": 29,
+      "average_share": 22.68493413294941,
+      "n_surveys": 30,
       "swing": null,
-      "trend_share": 24.9381887647653
+      "trend_share": 23.0
     },
     {
       "parliament_id": "de_be_abgeordnetenhaus",
       "party_id": "dawum:party:101",
       "party_name": "CDU",
-      "average_share": 19.49884735375826,
-      "n_surveys": 29,
+      "average_share": 18.358665374317496,
+      "n_surveys": 30,
       "swing": null,
-      "trend_share": 18.03438111083478
+      "trend_share": 18.0
     },
     {
       "parliament_id": "de_be_abgeordnetenhaus",
       "party_id": "dawum:party:7",
       "party_name": "AfD",
-      "average_share": 17.685333960764428,
-      "n_surveys": 29,
+      "average_share": 17.92470226373323,
+      "n_surveys": 30,
       "swing": null,
-      "trend_share": 17.017190555417393
+      "trend_share": 18.0
     },
     {
       "parliament_id": "de_be_abgeordnetenhaus",
       "party_id": "dawum:party:4",
       "party_name": "Grüne",
-      "average_share": 15.374092970388345,
-      "n_surveys": 29,
+      "average_share": 15.850224121555325,
+      "n_surveys": 30,
       "swing": null,
-      "trend_share": 14.026676035099518
+      "trend_share": 16.0
     },
     {
       "parliament_id": "de_be_abgeordnetenhaus",
       "party_id": "dawum:party:2",
       "party_name": "SPD",
-      "average_share": 12.152209798444584,
-      "n_surveys": 29,
+      "average_share": 11.275717041909036,
+      "n_surveys": 30,
       "swing": null,
-      "trend_share": 12.0
+      "trend_share": 11.0
     },
     {
       "parliament_id": "de_be_abgeordnetenhaus",
       "party_id": "dawum:party:23",
       "party_name": "BSW",
-      "average_share": 4.245277683241868,
-      "n_surveys": 29,
+      "average_share": 4.058693509950221,
+      "n_surveys": 30,
       "swing": null,
-      "trend_share": 4.983563533883011
+      "trend_share": 4.0
     },
     {
       "parliament_id": "de_be_abgeordnetenhaus",
       "party_id": "dawum:party:3",
       "party_name": "FDP",
-      "average_share": 2.9858370991080965,
-      "n_surveys": 23,
+      "average_share": 2.997520570471655,
+      "n_surveys": 24,
       "swing": null,
-      "trend_share": 2.9952204332350303
+      "trend_share": 3.0
     },
     {
       "parliament_id": "de_be_abgeordnetenhaus",
@@ -78,10 +78,10 @@
       "parliament_id": "de_be_abgeordnetenhaus",
       "party_id": "de:sonstige",
       "party_name": "Sonstige",
-      "average_share": 6.870646452169123,
-      "n_surveys": 29,
-      "swing": 1.2706464521691236,
-      "trend_share": 4.062239077881633
+      "average_share": 6.969046455240604,
+      "n_surveys": 30,
+      "swing": 1.3690464552406043,
+      "trend_share": 7.0
     }
   ]
 }
