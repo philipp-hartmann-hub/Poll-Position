@@ -357,53 +357,21 @@
       "default_government_label": "CDU + Grüne",
       "coalition_options": [
         {
-          "key": "de:cdu+de:fdp+de:spd",
+          "key": "de:cdu+de:spd",
           "parties": [
             "de:cdu",
-            "de:fdp",
             "de:spd"
           ],
           "seats": 35,
           "is_minimal_winning": true
         },
         {
-          "key": "de:cdu+de:spd+de:ssw",
+          "key": "de:cdu+de:gruene",
           "parties": [
             "de:cdu",
-            "de:spd",
-            "de:ssw"
-          ],
-          "seats": 35,
-          "is_minimal_winning": true
-        },
-        {
-          "key": "de:cdu+de:gruene+de:spd",
-          "parties": [
-            "de:cdu",
-            "de:gruene",
-            "de:spd"
-          ],
-          "seats": 43,
-          "is_minimal_winning": true
-        },
-        {
-          "key": "de:cdu+de:fdp+de:gruene",
-          "parties": [
-            "de:cdu",
-            "de:fdp",
             "de:gruene"
           ],
-          "seats": 36,
-          "is_minimal_winning": true
-        },
-        {
-          "key": "de:cdu+de:gruene+de:ssw",
-          "parties": [
-            "de:cdu",
-            "de:gruene",
-            "de:ssw"
-          ],
-          "seats": 36,
+          "seats": 39,
           "is_minimal_winning": true
         }
       ]

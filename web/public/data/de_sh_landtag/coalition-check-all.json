@@ -6,11 +6,10 @@
   "capped": false,
   "eligible_parties": [
     "de:cdu",
-    "de:afd",
     "de:gruene",
+    "de:afd",
     "de:spd",
     "de:linke",
-    "de:fdp",
     "de:ssw"
   ],
   "combinations": {
@@ -20,21 +19,21 @@
       ],
       "majority_probability": 0.0,
       "n_majority": 0,
-      "point_seats": 20,
-      "point_has_majority": false
-    },
-    "de:afd": {
-      "parties": [
-        "de:afd"
-      ],
-      "majority_probability": 0.0,
-      "n_majority": 0,
-      "point_seats": 13,
+      "point_seats": 25,
       "point_has_majority": false
     },
     "de:gruene": {
       "parties": [
         "de:gruene"
+      ],
+      "majority_probability": 0.0,
+      "n_majority": 0,
+      "point_seats": 14,
+      "point_has_majority": false
+    },
+    "de:afd": {
+      "parties": [
+        "de:afd"
       ],
       "majority_probability": 0.0,
       "n_majority": 0,
@@ -47,21 +46,12 @@
       ],
       "majority_probability": 0.0,
       "n_majority": 0,
-      "point_seats": 11,
+      "point_seats": 10,
       "point_has_majority": false
     },
     "de:linke": {
       "parties": [
         "de:linke"
-      ],
-      "majority_probability": 0.0,
-      "n_majority": 0,
-      "point_seats": 5,
-      "point_has_majority": false
-    },
-    "de:fdp": {
-      "parties": [
-        "de:fdp"
       ],
       "majority_probability": 0.0,
       "n_majority": 0,
@@ -77,54 +67,44 @@
       "point_seats": 4,
       "point_has_majority": false
     },
-    "de:afd|de:cdu": {
-      "parties": [
-        "de:afd",
-        "de:cdu"
-      ],
-      "majority_probability": 0.2075,
-      "n_majority": 83,
-      "point_seats": 33,
-      "point_has_majority": false
-    },
     "de:cdu|de:gruene": {
       "parties": [
         "de:cdu",
         "de:gruene"
       ],
-      "majority_probability": 0.1375,
-      "n_majority": 55,
-      "point_seats": 32,
-      "point_has_majority": false
+      "majority_probability": 0.9925,
+      "n_majority": 397,
+      "point_seats": 39,
+      "point_has_majority": true
+    },
+    "de:afd|de:cdu": {
+      "parties": [
+        "de:afd",
+        "de:cdu"
+      ],
+      "majority_probability": 0.895,
+      "n_majority": 358,
+      "point_seats": 37,
+      "point_has_majority": true
     },
     "de:cdu|de:spd": {
       "parties": [
         "de:cdu",
         "de:spd"
       ],
-      "majority_probability": 0.05,
-      "n_majority": 20,
-      "point_seats": 31,
-      "point_has_majority": false
+      "majority_probability": 0.615,
+      "n_majority": 246,
+      "point_seats": 35,
+      "point_has_majority": true
     },
     "de:cdu|de:linke": {
       "parties": [
         "de:cdu",
         "de:linke"
       ],
-      "majority_probability": 0.0,
-      "n_majority": 0,
-      "point_seats": 25,
-      "point_has_majority": false
-    },
-    "de:cdu|de:fdp": {
-      "parties": [
-        "de:cdu",
-        "de:fdp"
-      ],
-      "majority_probability": 0.0,
-      "n_majority": 0,
-      "point_seats": 24,
+      "majority_probability": 0.0025,
+      "n_majority": 1,
+      "point_seats": 29,
       "point_has_majority": false
     },
     "de:cdu|de:ssw": {
@@ -134,7 +114,7 @@
       ],
       "majority_probability": 0.0,
       "n_majority": 0,
-      "point_seats": 24,
+      "point_seats": 29,
       "point_has_majority": false
     },
     "de:afd|de:gruene": {
@@ -144,47 +124,7 @@
       ],
       "majority_probability": 0.0,
       "n_majority": 0,
-      "point_seats": 25,
-      "point_has_majority": false
-    },
-    "de:afd|de:spd": {
-      "parties": [
-        "de:afd",
-        "de:spd"
-      ],
-      "majority_probability": 0.0,
-      "n_majority": 0,
-      "point_seats": 24,
-      "point_has_majority": false
-    },
-    "de:afd|de:linke": {
-      "parties": [
-        "de:afd",
-        "de:linke"
-      ],
-      "majority_probability": 0.0,
-      "n_majority": 0,
-      "point_seats": 18,
-      "point_has_majority": false
-    },
-    "de:afd|de:fdp": {
-      "parties": [
-        "de:afd",
-        "de:fdp"
-      ],
-      "majority_probability": 0.0,
-      "n_majority": 0,
-      "point_seats": 17,
-      "point_has_majority": false
-    },
-    "de:afd|de:ssw": {
-      "parties": [
-        "de:afd",
-        "de:ssw"
-      ],
-      "majority_probability": 0.0,
-      "n_majority": 0,
-      "point_seats": 17,
+      "point_seats": 26,
       "point_has_majority": false
     },
     "de:gruene|de:spd": {
@@ -194,7 +134,7 @@
       ],
       "majority_probability": 0.0,
       "n_majority": 0,
-      "point_seats": 23,
+      "point_seats": 24,
       "point_has_majority": false
     },
     "de:gruene|de:linke": {
@@ -204,22 +144,42 @@
       ],
       "majority_probability": 0.0,
       "n_majority": 0,
-      "point_seats": 17,
+      "point_seats": 18,
       "point_has_majority": false
     },
-    "de:fdp|de:gruene": {
+    "de:gruene|de:ssw": {
       "parties": [
-        "de:fdp",
-        "de:gruene"
+        "de:gruene",
+        "de:ssw"
+      ],
+      "majority_probability": 0.0,
+      "n_majority": 0,
+      "point_seats": 18,
+      "point_has_majority": false
+    },
+    "de:afd|de:spd": {
+      "parties": [
+        "de:afd",
+        "de:spd"
+      ],
+      "majority_probability": 0.0,
+      "n_majority": 0,
+      "point_seats": 22,
+      "point_has_majority": false
+    },
+    "de:afd|de:linke": {
+      "parties": [
+        "de:afd",
+        "de:linke"
       ],
       "majority_probability": 0.0,
       "n_majority": 0,
       "point_seats": 16,
       "point_has_majority": false
     },
-    "de:gruene|de:ssw": {
+    "de:afd|de:ssw": {
       "parties": [
-        "de:gruene",
+        "de:afd",
         "de:ssw"
       ],
       "majority_probability": 0.0,
@@ -234,17 +194,7 @@
       ],
       "majority_probability": 0.0,
       "n_majority": 0,
-      "point_seats": 16,
-      "point_has_majority": false
-    },
-    "de:fdp|de:spd": {
-      "parties": [
-        "de:fdp",
-        "de:spd"
-      ],
-      "majority_probability": 0.0,
-      "n_majority": 0,
-      "point_seats": 15,
+      "point_seats": 14,
       "point_has_majority": false
     },
     "de:spd|de:ssw": {
@@ -254,32 +204,12 @@
       ],
       "majority_probability": 0.0,
       "n_majority": 0,
-      "point_seats": 15,
-      "point_has_majority": false
-    },
-    "de:fdp|de:linke": {
-      "parties": [
-        "de:fdp",
-        "de:linke"
-      ],
-      "majority_probability": 0.0,
-      "n_majority": 0,
-      "point_seats": 9,
+      "point_seats": 14,
       "point_has_majority": false
     },
     "de:linke|de:ssw": {
       "parties": [
         "de:linke",
-        "de:ssw"
-      ],
-      "majority_probability": 0.0,
-      "n_majority": 0,
-      "point_seats": 9,
-      "point_has_majority": false
-    },
-    "de:fdp|de:ssw": {
-      "parties": [
-        "de:fdp",
         "de:ssw"
       ],
       "majority_probability": 0.0,
@@ -295,51 +225,7 @@
       ],
       "majority_probability": 1.0,
       "n_majority": 400,
-      "point_seats": 45,
-      "point_has_majority": true
-    },
-    "de:afd|de:cdu|de:spd": {
-      "parties": [
-        "de:afd",
-        "de:cdu",
-        "de:spd"
-      ],
-      "majority_probability": 1.0,
-      "n_majority": 400,
-      "point_seats": 44,
-      "point_has_majority": true
-    },
-    "de:afd|de:cdu|de:linke": {
-      "parties": [
-        "de:afd",
-        "de:cdu",
-        "de:linke"
-      ],
-      "majority_probability": 0.975,
-      "n_majority": 390,
-      "point_seats": 38,
-      "point_has_majority": true
-    },
-    "de:afd|de:cdu|de:fdp": {
-      "parties": [
-        "de:afd",
-        "de:cdu",
-        "de:fdp"
-      ],
-      "majority_probability": 0.875,
-      "n_majority": 350,
-      "point_seats": 37,
-      "point_has_majority": true
-    },
-    "de:afd|de:cdu|de:ssw": {
-      "parties": [
-        "de:afd",
-        "de:cdu",
-        "de:ssw"
-      ],
-      "majority_probability": 0.8925,
-      "n_majority": 357,
-      "point_seats": 37,
+      "point_seats": 51,
       "point_has_majority": true
     },
     "de:cdu|de:gruene|de:spd": {
@@ -350,7 +236,7 @@
       ],
       "majority_probability": 1.0,
       "n_majority": 400,
-      "point_seats": 43,
+      "point_seats": 49,
       "point_has_majority": true
     },
     "de:cdu|de:gruene|de:linke": {
@@ -359,20 +245,9 @@
         "de:gruene",
         "de:linke"
       ],
-      "majority_probability": 0.9175,
-      "n_majority": 367,
-      "point_seats": 37,
-      "point_has_majority": true
-    },
-    "de:cdu|de:fdp|de:gruene": {
-      "parties": [
-        "de:cdu",
-        "de:fdp",
-        "de:gruene"
-      ],
-      "majority_probability": 0.8025,
-      "n_majority": 321,
-      "point_seats": 36,
+      "majority_probability": 1.0,
+      "n_majority": 400,
+      "point_seats": 43,
       "point_has_majority": true
     },
     "de:cdu|de:gruene|de:ssw": {
@@ -381,9 +256,42 @@
         "de:gruene",
         "de:ssw"
       ],
-      "majority_probability": 0.795,
-      "n_majority": 318,
-      "point_seats": 36,
+      "majority_probability": 1.0,
+      "n_majority": 400,
+      "point_seats": 43,
+      "point_has_majority": true
+    },
+    "de:afd|de:cdu|de:spd": {
+      "parties": [
+        "de:afd",
+        "de:cdu",
+        "de:spd"
+      ],
+      "majority_probability": 1.0,
+      "n_majority": 400,
+      "point_seats": 47,
+      "point_has_majority": true
+    },
+    "de:afd|de:cdu|de:linke": {
+      "parties": [
+        "de:afd",
+        "de:cdu",
+        "de:linke"
+      ],
+      "majority_probability": 0.985,
+      "n_majority": 394,
+      "point_seats": 41,
+      "point_has_majority": true
+    },
+    "de:afd|de:cdu|de:ssw": {
+      "parties": [
+        "de:afd",
+        "de:cdu",
+        "de:ssw"
+      ],
+      "majority_probability": 0.9975,
+      "n_majority": 399,
+      "point_seats": 41,
       "point_has_majority": true
     },
     "de:cdu|de:linke|de:spd": {
@@ -392,20 +300,9 @@
         "de:linke",
         "de:spd"
       ],
-      "majority_probability": 0.7475,
-      "n_majority": 299,
-      "point_seats": 36,
-      "point_has_majority": true
-    },
-    "de:cdu|de:fdp|de:spd": {
-      "parties": [
-        "de:cdu",
-        "de:fdp",
-        "de:spd"
-      ],
-      "majority_probability": 0.5125,
-      "n_majority": 205,
-      "point_seats": 35,
+      "majority_probability": 0.9125,
+      "n_majority": 365,
+      "point_seats": 39,
       "point_has_majority": true
     },
     "de:cdu|de:spd|de:ssw": {
@@ -414,21 +311,10 @@
         "de:spd",
         "de:ssw"
       ],
-      "majority_probability": 0.5425,
-      "n_majority": 217,
-      "point_seats": 35,
+      "majority_probability": 0.975,
+      "n_majority": 390,
+      "point_seats": 39,
       "point_has_majority": true
-    },
-    "de:cdu|de:fdp|de:linke": {
-      "parties": [
-        "de:cdu",
-        "de:fdp",
-        "de:linke"
-      ],
-      "majority_probability": 0.0,
-      "n_majority": 0,
-      "point_seats": 29,
-      "point_has_majority": false
     },
     "de:cdu|de:linke|de:ssw": {
       "parties": [
@@ -436,20 +322,9 @@
         "de:linke",
         "de:ssw"
       ],
-      "majority_probability": 0.0025,
-      "n_majority": 1,
-      "point_seats": 29,
-      "point_has_majority": false
-    },
-    "de:cdu|de:fdp|de:ssw": {
-      "parties": [
-        "de:cdu",
-        "de:fdp",
-        "de:ssw"
-      ],
-      "majority_probability": 0.0,
-      "n_majority": 0,
-      "point_seats": 28,
+      "majority_probability": 0.0825,
+      "n_majority": 33,
+      "point_seats": 33,
       "point_has_majority": false
     },
     "de:afd|de:gruene|de:spd": {
@@ -458,8 +333,8 @@
         "de:gruene",
         "de:spd"
       ],
-      "majority_probability": 0.85,
-      "n_majority": 340,
+      "majority_probability": 0.84,
+      "n_majority": 336,
       "point_seats": 36,
       "point_has_majority": true
     },
@@ -469,20 +344,9 @@
         "de:gruene",
         "de:linke"
       ],
-      "majority_probability": 0.0275,
-      "n_majority": 11,
+      "majority_probability": 0.005,
+      "n_majority": 2,
       "point_seats": 30,
-      "point_has_majority": false
-    },
-    "de:afd|de:fdp|de:gruene": {
-      "parties": [
-        "de:afd",
-        "de:fdp",
-        "de:gruene"
-      ],
-      "majority_probability": 0.0,
-      "n_majority": 0,
-      "point_seats": 29,
       "point_has_majority": false
     },
     "de:afd|de:gruene|de:ssw": {
@@ -491,75 +355,9 @@
         "de:gruene",
         "de:ssw"
       ],
-      "majority_probability": 0.0125,
-      "n_majority": 5,
-      "point_seats": 29,
-      "point_has_majority": false
-    },
-    "de:afd|de:linke|de:spd": {
-      "parties": [
-        "de:afd",
-        "de:linke",
-        "de:spd"
-      ],
-      "majority_probability": 0.01,
-      "n_majority": 4,
-      "point_seats": 29,
-      "point_has_majority": false
-    },
-    "de:afd|de:fdp|de:spd": {
-      "parties": [
-        "de:afd",
-        "de:fdp",
-        "de:spd"
-      ],
-      "majority_probability": 0.0,
-      "n_majority": 0,
-      "point_seats": 28,
-      "point_has_majority": false
-    },
-    "de:afd|de:spd|de:ssw": {
-      "parties": [
-        "de:afd",
-        "de:spd",
-        "de:ssw"
-      ],
-      "majority_probability": 0.0,
-      "n_majority": 0,
-      "point_seats": 28,
-      "point_has_majority": false
-    },
-    "de:afd|de:fdp|de:linke": {
-      "parties": [
-        "de:afd",
-        "de:fdp",
-        "de:linke"
-      ],
-      "majority_probability": 0.0,
-      "n_majority": 0,
-      "point_seats": 22,
-      "point_has_majority": false
-    },
-    "de:afd|de:linke|de:ssw": {
-      "parties": [
-        "de:afd",
-        "de:linke",
-        "de:ssw"
-      ],
-      "majority_probability": 0.0,
-      "n_majority": 0,
-      "point_seats": 22,
-      "point_has_majority": false
-    },
-    "de:afd|de:fdp|de:ssw": {
-      "parties": [
-        "de:afd",
-        "de:fdp",
-        "de:ssw"
-      ],
-      "majority_probability": 0.0,
-      "n_majority": 0,
-      "point_seats": 21,
+      "majority_probability": 0.0325,
+      "n_majority": 13,
+      "point_seats": 30,
       "point_has_majority": false
     },
     "de:gruene|de:linke|de:spd": {
@@ -568,20 +366,9 @@
         "de:linke",
         "de:spd"
       ],
-      "majority_probability": 0.0025,
-      "n_majority": 1,
-      "point_seats": 28,
-      "point_has_majority": false
-    },
-    "de:fdp|de:gruene|de:spd": {
-      "parties": [
-        "de:fdp",
-        "de:gruene",
-        "de:spd"
-      ],
       "majority_probability": 0.0,
       "n_majority": 0,
-      "point_seats": 27,
+      "point_seats": 28,
       "point_has_majority": false
     },
     "de:gruene|de:spd|de:ssw": {
@@ -592,18 +379,7 @@
       ],
       "majority_probability": 0.0,
       "n_majority": 0,
-      "point_seats": 27,
-      "point_has_majority": false
-    },
-    "de:fdp|de:gruene|de:linke": {
-      "parties": [
-        "de:fdp",
-        "de:gruene",
-        "de:linke"
-      ],
-      "majority_probability": 0.0,
-      "n_majority": 0,
-      "point_seats": 21,
+      "point_seats": 28,
       "point_has_majority": false
     },
     "de:gruene|de:linke|de:ssw": {
@@ -614,25 +390,36 @@
       ],
       "majority_probability": 0.0,
       "n_majority": 0,
-      "point_seats": 21,
+      "point_seats": 22,
       "point_has_majority": false
     },
-    "de:fdp|de:gruene|de:ssw": {
+    "de:afd|de:linke|de:spd": {
       "parties": [
-        "de:fdp",
-        "de:gruene",
+        "de:afd",
+        "de:linke",
+        "de:spd"
+      ],
+      "majority_probability": 0.0,
+      "n_majority": 0,
+      "point_seats": 26,
+      "point_has_majority": false
+    },
+    "de:afd|de:spd|de:ssw": {
+      "parties": [
+        "de:afd",
+        "de:spd",
         "de:ssw"
       ],
       "majority_probability": 0.0,
       "n_majority": 0,
-      "point_seats": 20,
+      "point_seats": 26,
       "point_has_majority": false
     },
-    "de:fdp|de:linke|de:spd": {
+    "de:afd|de:linke|de:ssw": {
       "parties": [
-        "de:fdp",
+        "de:afd",
         "de:linke",
-        "de:spd"
+        "de:ssw"
       ],
       "majority_probability": 0.0,
       "n_majority": 0,
@@ -647,29 +434,7 @@
       ],
       "majority_probability": 0.0,
       "n_majority": 0,
-      "point_seats": 20,
-      "point_has_majority": false
-    },
-    "de:fdp|de:spd|de:ssw": {
-      "parties": [
-        "de:fdp",
-        "de:spd",
-        "de:ssw"
-      ],
-      "majority_probability": 0.0,
-      "n_majority": 0,
-      "point_seats": 19,
-      "point_has_majority": false
-    },
-    "de:fdp|de:linke|de:ssw": {
-      "parties": [
-        "de:fdp",
-        "de:linke",
-        "de:ssw"
-      ],
-      "majority_probability": 0.0,
-      "n_majority": 0,
-      "point_seats": 13,
+      "point_seats": 18,
       "point_has_majority": false
     },
     "de:afd|de:cdu|de:gruene|de:spd": {
@@ -681,7 +446,7 @@
       ],
       "majority_probability": 1.0,
       "n_majority": 400,
-      "point_seats": 56,
+      "point_seats": 61,
       "point_has_majority": true
     },
     "de:afd|de:cdu|de:gruene|de:linke": {
@@ -693,19 +458,7 @@
       ],
       "majority_probability": 1.0,
       "n_majority": 400,
-      "point_seats": 50,
-      "point_has_majority": true
-    },
-    "de:afd|de:cdu|de:fdp|de:gruene": {
-      "parties": [
-        "de:afd",
-        "de:cdu",
-        "de:fdp",
-        "de:gruene"
-      ],
-      "majority_probability": 1.0,
-      "n_majority": 400,
-      "point_seats": 49,
+      "point_seats": 55,
       "point_has_majority": true
     },
     "de:afd|de:cdu|de:gruene|de:ssw": {
@@ -717,79 +470,7 @@
       ],
       "majority_probability": 1.0,
       "n_majority": 400,
-      "point_seats": 49,
-      "point_has_majority": true
-    },
-    "de:afd|de:cdu|de:linke|de:spd": {
-      "parties": [
-        "de:afd",
-        "de:cdu",
-        "de:linke",
-        "de:spd"
-      ],
-      "majority_probability": 1.0,
-      "n_majority": 400,
-      "point_seats": 49,
-      "point_has_majority": true
-    },
-    "de:afd|de:cdu|de:fdp|de:spd": {
-      "parties": [
-        "de:afd",
-        "de:cdu",
-        "de:fdp",
-        "de:spd"
-      ],
-      "majority_probability": 1.0,
-      "n_majority": 400,
-      "point_seats": 48,
-      "point_has_majority": true
-    },
-    "de:afd|de:cdu|de:spd|de:ssw": {
-      "parties": [
-        "de:afd",
-        "de:cdu",
-        "de:spd",
-        "de:ssw"
-      ],
-      "majority_probability": 1.0,
-      "n_majority": 400,
-      "point_seats": 48,
-      "point_has_majority": true
-    },
-    "de:afd|de:cdu|de:fdp|de:linke": {
-      "parties": [
-        "de:afd",
-        "de:cdu",
-        "de:fdp",
-        "de:linke"
-      ],
-      "majority_probability": 1.0,
-      "n_majority": 400,
-      "point_seats": 42,
-      "point_has_majority": true
-    },
-    "de:afd|de:cdu|de:linke|de:ssw": {
-      "parties": [
-        "de:afd",
-        "de:cdu",
-        "de:linke",
-        "de:ssw"
-      ],
-      "majority_probability": 1.0,
-      "n_majority": 400,
-      "point_seats": 42,
-      "point_has_majority": true
-    },
-    "de:afd|de:cdu|de:fdp|de:ssw": {
-      "parties": [
-        "de:afd",
-        "de:cdu",
-        "de:fdp",
-        "de:ssw"
-      ],
-      "majority_probability": 0.9975,
-      "n_majority": 399,
-      "point_seats": 41,
+      "point_seats": 55,
       "point_has_majority": true
     },
     "de:cdu|de:gruene|de:linke|de:spd": {
@@ -801,19 +482,7 @@
       ],
       "majority_probability": 1.0,
       "n_majority": 400,
-      "point_seats": 48,
-      "point_has_majority": true
-    },
-    "de:cdu|de:fdp|de:gruene|de:spd": {
-      "parties": [
-        "de:cdu",
-        "de:fdp",
-        "de:gruene",
-        "de:spd"
-      ],
-      "majority_probability": 1.0,
-      "n_majority": 400,
-      "point_seats": 47,
+      "point_seats": 53,
       "point_has_majority": true
     },
     "de:cdu|de:gruene|de:spd|de:ssw": {
@@ -825,19 +494,7 @@
       ],
       "majority_probability": 1.0,
       "n_majority": 400,
-      "point_seats": 47,
-      "point_has_majority": true
-    },
-    "de:cdu|de:fdp|de:gruene|de:linke": {
-      "parties": [
-        "de:cdu",
-        "de:fdp",
-        "de:gruene",
-        "de:linke"
-      ],
-      "majority_probability": 1.0,
-      "n_majority": 400,
-      "point_seats": 41,
+      "point_seats": 53,
       "point_has_majority": true
     },
     "de:cdu|de:gruene|de:linke|de:ssw": {
@@ -849,31 +506,43 @@
       ],
       "majority_probability": 1.0,
       "n_majority": 400,
-      "point_seats": 41,
+      "point_seats": 47,
       "point_has_majority": true
     },
-    "de:cdu|de:fdp|de:gruene|de:ssw": {
+    "de:afd|de:cdu|de:linke|de:spd": {
       "parties": [
+        "de:afd",
         "de:cdu",
-        "de:fdp",
-        "de:gruene",
-        "de:ssw"
-      ],
-      "majority_probability": 0.99,
-      "n_majority": 396,
-      "point_seats": 40,
-      "point_has_majority": true
-    },
-    "de:cdu|de:fdp|de:linke|de:spd": {
-      "parties": [
-        "de:cdu",
-        "de:fdp",
         "de:linke",
         "de:spd"
       ],
-      "majority_probability": 0.9875,
-      "n_majority": 395,
-      "point_seats": 40,
+      "majority_probability": 1.0,
+      "n_majority": 400,
+      "point_seats": 51,
+      "point_has_majority": true
+    },
+    "de:afd|de:cdu|de:spd|de:ssw": {
+      "parties": [
+        "de:afd",
+        "de:cdu",
+        "de:spd",
+        "de:ssw"
+      ],
+      "majority_probability": 1.0,
+      "n_majority": 400,
+      "point_seats": 51,
+      "point_has_majority": true
+    },
+    "de:afd|de:cdu|de:linke|de:ssw": {
+      "parties": [
+        "de:afd",
+        "de:cdu",
+        "de:linke",
+        "de:ssw"
+      ],
+      "majority_probability": 1.0,
+      "n_majority": 400,
+      "point_seats": 45,
       "point_has_majority": true
     },
     "de:cdu|de:linke|de:spd|de:ssw": {
@@ -885,32 +554,8 @@
       ],
       "majority_probability": 1.0,
       "n_majority": 400,
-      "point_seats": 40,
+      "point_seats": 43,
       "point_has_majority": true
-    },
-    "de:cdu|de:fdp|de:spd|de:ssw": {
-      "parties": [
-        "de:cdu",
-        "de:fdp",
-        "de:spd",
-        "de:ssw"
-      ],
-      "majority_probability": 0.9725,
-      "n_majority": 389,
-      "point_seats": 39,
-      "point_has_majority": true
-    },
-    "de:cdu|de:fdp|de:linke|de:ssw": {
-      "parties": [
-        "de:cdu",
-        "de:fdp",
-        "de:linke",
-        "de:ssw"
-      ],
-      "majority_probability": 0.15,
-      "n_majority": 60,
-      "point_seats": 33,
-      "point_has_majority": false
     },
     "de:afd|de:gruene|de:linke|de:spd": {
       "parties": [
@@ -919,20 +564,8 @@
         "de:linke",
         "de:spd"
       ],
-      "majority_probability": 1.0,
-      "n_majority": 400,
-      "point_seats": 41,
-      "point_has_majority": true
-    },
-    "de:afd|de:fdp|de:gruene|de:spd": {
-      "parties": [
-        "de:afd",
-        "de:fdp",
-        "de:gruene",
-        "de:spd"
-      ],
-      "majority_probability": 0.9975,
-      "n_majority": 399,
+      "majority_probability": 0.9775,
+      "n_majority": 391,
       "point_seats": 40,
       "point_has_majority": true
     },
@@ -943,22 +576,10 @@
         "de:spd",
         "de:ssw"
       ],
-      "majority_probability": 1.0,
-      "n_majority": 400,
+      "majority_probability": 0.995,
+      "n_majority": 398,
       "point_seats": 40,
       "point_has_majority": true
-    },
-    "de:afd|de:fdp|de:gruene|de:linke": {
-      "parties": [
-        "de:afd",
-        "de:fdp",
-        "de:gruene",
-        "de:linke"
-      ],
-      "majority_probability": 0.4575,
-      "n_majority": 183,
-      "point_seats": 34,
-      "point_has_majority": false
     },
     "de:afd|de:gruene|de:linke|de:ssw": {
       "parties": [
@@ -967,81 +588,9 @@
         "de:linke",
         "de:ssw"
       ],
-      "majority_probability": 0.4875,
-      "n_majority": 195,
+      "majority_probability": 0.255,
+      "n_majority": 102,
       "point_seats": 34,
-      "point_has_majority": false
-    },
-    "de:afd|de:fdp|de:gruene|de:ssw": {
-      "parties": [
-        "de:afd",
-        "de:fdp",
-        "de:gruene",
-        "de:ssw"
-      ],
-      "majority_probability": 0.2525,
-      "n_majority": 101,
-      "point_seats": 33,
-      "point_has_majority": false
-    },
-    "de:afd|de:fdp|de:linke|de:spd": {
-      "parties": [
-        "de:afd",
-        "de:fdp",
-        "de:linke",
-        "de:spd"
-      ],
-      "majority_probability": 0.205,
-      "n_majority": 82,
-      "point_seats": 33,
-      "point_has_majority": false
-    },
-    "de:afd|de:linke|de:spd|de:ssw": {
-      "parties": [
-        "de:afd",
-        "de:linke",
-        "de:spd",
-        "de:ssw"
-      ],
-      "majority_probability": 0.1975,
-      "n_majority": 79,
-      "point_seats": 33,
-      "point_has_majority": false
-    },
-    "de:afd|de:fdp|de:spd|de:ssw": {
-      "parties": [
-        "de:afd",
-        "de:fdp",
-        "de:spd",
-        "de:ssw"
-      ],
-      "majority_probability": 0.0825,
-      "n_majority": 33,
-      "point_seats": 32,
-      "point_has_majority": false
-    },
-    "de:afd|de:fdp|de:linke|de:ssw": {
-      "parties": [
-        "de:afd",
-        "de:fdp",
-        "de:linke",
-        "de:ssw"
-      ],
-      "majority_probability": 0.0,
-      "n_majority": 0,
-      "point_seats": 26,
-      "point_has_majority": false
-    },
-    "de:fdp|de:gruene|de:linke|de:spd": {
-      "parties": [
-        "de:fdp",
-        "de:gruene",
-        "de:linke",
-        "de:spd"
-      ],
-      "majority_probability": 0.1075,
-      "n_majority": 43,
-      "point_seats": 32,
       "point_has_majority": false
     },
     "de:gruene|de:linke|de:spd|de:ssw": {
@@ -1051,45 +600,21 @@
         "de:spd",
         "de:ssw"
       ],
-      "majority_probability": 0.125,
-      "n_majority": 50,
+      "majority_probability": 0.04,
+      "n_majority": 16,
       "point_seats": 32,
       "point_has_majority": false
     },
-    "de:fdp|de:gruene|de:spd|de:ssw": {
+    "de:afd|de:linke|de:spd|de:ssw": {
       "parties": [
-        "de:fdp",
-        "de:gruene",
-        "de:spd",
-        "de:ssw"
-      ],
-      "majority_probability": 0.025,
-      "n_majority": 10,
-      "point_seats": 31,
-      "point_has_majority": false
-    },
-    "de:fdp|de:gruene|de:linke|de:ssw": {
-      "parties": [
-        "de:fdp",
-        "de:gruene",
-        "de:linke",
-        "de:ssw"
-      ],
-      "majority_probability": 0.0,
-      "n_majority": 0,
-      "point_seats": 25,
-      "point_has_majority": false
-    },
-    "de:fdp|de:linke|de:spd|de:ssw": {
-      "parties": [
-        "de:fdp",
+        "de:afd",
         "de:linke",
         "de:spd",
         "de:ssw"
       ],
       "majority_probability": 0.0,
       "n_majority": 0,
-      "point_seats": 24,
+      "point_seats": 30,
       "point_has_majority": false
     },
     "de:afd|de:cdu|de:gruene|de:linke|de:spd": {
@@ -1102,20 +627,7 @@
       ],
       "majority_probability": 1.0,
       "n_majority": 400,
-      "point_seats": 61,
-      "point_has_majority": true
-    },
-    "de:afd|de:cdu|de:fdp|de:gruene|de:spd": {
-      "parties": [
-        "de:afd",
-        "de:cdu",
-        "de:fdp",
-        "de:gruene",
-        "de:spd"
-      ],
-      "majority_probability": 1.0,
-      "n_majority": 400,
-      "point_seats": 60,
+      "point_seats": 65,
       "point_has_majority": true
     },
     "de:afd|de:cdu|de:gruene|de:spd|de:ssw": {
@@ -1128,20 +640,7 @@
       ],
       "majority_probability": 1.0,
       "n_majority": 400,
-      "point_seats": 60,
-      "point_has_majority": true
-    },
-    "de:afd|de:cdu|de:fdp|de:gruene|de:linke": {
-      "parties": [
-        "de:afd",
-        "de:cdu",
-        "de:fdp",
-        "de:gruene",
-        "de:linke"
-      ],
-      "majority_probability": 1.0,
-      "n_majority": 400,
-      "point_seats": 54,
+      "point_seats": 65,
       "point_has_majority": true
     },
     "de:afd|de:cdu|de:gruene|de:linke|de:ssw": {
@@ -1154,85 +653,7 @@
       ],
       "majority_probability": 1.0,
       "n_majority": 400,
-      "point_seats": 54,
-      "point_has_majority": true
-    },
-    "de:afd|de:cdu|de:fdp|de:gruene|de:ssw": {
-      "parties": [
-        "de:afd",
-        "de:cdu",
-        "de:fdp",
-        "de:gruene",
-        "de:ssw"
-      ],
-      "majority_probability": 1.0,
-      "n_majority": 400,
-      "point_seats": 53,
-      "point_has_majority": true
-    },
-    "de:afd|de:cdu|de:fdp|de:linke|de:spd": {
-      "parties": [
-        "de:afd",
-        "de:cdu",
-        "de:fdp",
-        "de:linke",
-        "de:spd"
-      ],
-      "majority_probability": 1.0,
-      "n_majority": 400,
-      "point_seats": 53,
-      "point_has_majority": true
-    },
-    "de:afd|de:cdu|de:linke|de:spd|de:ssw": {
-      "parties": [
-        "de:afd",
-        "de:cdu",
-        "de:linke",
-        "de:spd",
-        "de:ssw"
-      ],
-      "majority_probability": 1.0,
-      "n_majority": 400,
-      "point_seats": 53,
-      "point_has_majority": true
-    },
-    "de:afd|de:cdu|de:fdp|de:spd|de:ssw": {
-      "parties": [
-        "de:afd",
-        "de:cdu",
-        "de:fdp",
-        "de:spd",
-        "de:ssw"
-      ],
-      "majority_probability": 1.0,
-      "n_majority": 400,
-      "point_seats": 52,
-      "point_has_majority": true
-    },
-    "de:afd|de:cdu|de:fdp|de:linke|de:ssw": {
-      "parties": [
-        "de:afd",
-        "de:cdu",
-        "de:fdp",
-        "de:linke",
-        "de:ssw"
-      ],
-      "majority_probability": 1.0,
-      "n_majority": 400,
-      "point_seats": 46,
-      "point_has_majority": true
-    },
-    "de:cdu|de:fdp|de:gruene|de:linke|de:spd": {
-      "parties": [
-        "de:cdu",
-        "de:fdp",
-        "de:gruene",
-        "de:linke",
-        "de:spd"
-      ],
-      "majority_probability": 1.0,
-      "n_majority": 400,
-      "point_seats": 52,
+      "point_seats": 59,
       "point_has_majority": true
     },
     "de:cdu|de:gruene|de:linke|de:spd|de:ssw": {
@@ -1245,59 +666,20 @@
       ],
       "majority_probability": 1.0,
       "n_majority": 400,
-      "point_seats": 52,
+      "point_seats": 57,
       "point_has_majority": true
     },
-    "de:cdu|de:fdp|de:gruene|de:spd|de:ssw": {
-      "parties": [
-        "de:cdu",
-        "de:fdp",
-        "de:gruene",
-        "de:spd",
-        "de:ssw"
-      ],
-      "majority_probability": 1.0,
-      "n_majority": 400,
-      "point_seats": 51,
-      "point_has_majority": true
-    },
-    "de:cdu|de:fdp|de:gruene|de:linke|de:ssw": {
-      "parties": [
-        "de:cdu",
-        "de:fdp",
-        "de:gruene",
-        "de:linke",
-        "de:ssw"
-      ],
-      "majority_probability": 1.0,
-      "n_majority": 400,
-      "point_seats": 45,
-      "point_has_majority": true
-    },
-    "de:cdu|de:fdp|de:linke|de:spd|de:ssw": {
-      "parties": [
-        "de:cdu",
-        "de:fdp",
-        "de:linke",
-        "de:spd",
-        "de:ssw"
-      ],
-      "majority_probability": 1.0,
-      "n_majority": 400,
-      "point_seats": 44,
-      "point_has_majority": true
-    },
-    "de:afd|de:fdp|de:gruene|de:linke|de:spd": {
+    "de:afd|de:cdu|de:linke|de:spd|de:ssw": {
       "parties": [
         "de:afd",
-        "de:fdp",
-        "de:gruene",
+        "de:cdu",
         "de:linke",
-        "de:spd"
+        "de:spd",
+        "de:ssw"
       ],
       "majority_probability": 1.0,
       "n_majority": 400,
-      "point_seats": 45,
+      "point_seats": 55,
       "point_has_majority": true
     },
     "de:afd|de:gruene|de:linke|de:spd|de:ssw": {
@@ -1310,164 +692,13 @@
       ],
       "majority_probability": 1.0,
       "n_majority": 400,
-      "point_seats": 45,
-      "point_has_majority": true
-    },
-    "de:afd|de:fdp|de:gruene|de:spd|de:ssw": {
-      "parties": [
-        "de:afd",
-        "de:fdp",
-        "de:gruene",
-        "de:spd",
-        "de:ssw"
-      ],
-      "majority_probability": 1.0,
-      "n_majority": 400,
       "point_seats": 44,
-      "point_has_majority": true
-    },
-    "de:afd|de:fdp|de:gruene|de:linke|de:ssw": {
-      "parties": [
-        "de:afd",
-        "de:fdp",
-        "de:gruene",
-        "de:linke",
-        "de:ssw"
-      ],
-      "majority_probability": 0.95,
-      "n_majority": 380,
-      "point_seats": 38,
-      "point_has_majority": true
-    },
-    "de:afd|de:fdp|de:linke|de:spd|de:ssw": {
-      "parties": [
-        "de:afd",
-        "de:fdp",
-        "de:linke",
-        "de:spd",
-        "de:ssw"
-      ],
-      "majority_probability": 0.8625,
-      "n_majority": 345,
-      "point_seats": 37,
-      "point_has_majority": true
-    },
-    "de:fdp|de:gruene|de:linke|de:spd|de:ssw": {
-      "parties": [
-        "de:fdp",
-        "de:gruene",
-        "de:linke",
-        "de:spd",
-        "de:ssw"
-      ],
-      "majority_probability": 0.7925,
-      "n_majority": 317,
-      "point_seats": 36,
-      "point_has_majority": true
-    },
-    "de:afd|de:cdu|de:fdp|de:gruene|de:linke|de:spd": {
-      "parties": [
-        "de:afd",
-        "de:cdu",
-        "de:fdp",
-        "de:gruene",
-        "de:linke",
-        "de:spd"
-      ],
-      "majority_probability": 1.0,
-      "n_majority": 400,
-      "point_seats": 65,
       "point_has_majority": true
     },
     "de:afd|de:cdu|de:gruene|de:linke|de:spd|de:ssw": {
       "parties": [
         "de:afd",
         "de:cdu",
-        "de:gruene",
-        "de:linke",
-        "de:spd",
-        "de:ssw"
-      ],
-      "majority_probability": 1.0,
-      "n_majority": 400,
-      "point_seats": 65,
-      "point_has_majority": true
-    },
-    "de:afd|de:cdu|de:fdp|de:gruene|de:spd|de:ssw": {
-      "parties": [
-        "de:afd",
-        "de:cdu",
-        "de:fdp",
-        "de:gruene",
-        "de:spd",
-        "de:ssw"
-      ],
-      "majority_probability": 1.0,
-      "n_majority": 400,
-      "point_seats": 64,
-      "point_has_majority": true
-    },
-    "de:afd|de:cdu|de:fdp|de:gruene|de:linke|de:ssw": {
-      "parties": [
-        "de:afd",
-        "de:cdu",
-        "de:fdp",
-        "de:gruene",
-        "de:linke",
-        "de:ssw"
-      ],
-      "majority_probability": 1.0,
-      "n_majority": 400,
-      "point_seats": 58,
-      "point_has_majority": true
-    },
-    "de:afd|de:cdu|de:fdp|de:linke|de:spd|de:ssw": {
-      "parties": [
-        "de:afd",
-        "de:cdu",
-        "de:fdp",
-        "de:linke",
-        "de:spd",
-        "de:ssw"
-      ],
-      "majority_probability": 1.0,
-      "n_majority": 400,
-      "point_seats": 57,
-      "point_has_majority": true
-    },
-    "de:cdu|de:fdp|de:gruene|de:linke|de:spd|de:ssw": {
-      "parties": [
-        "de:cdu",
-        "de:fdp",
-        "de:gruene",
-        "de:linke",
-        "de:spd",
-        "de:ssw"
-      ],
-      "majority_probability": 1.0,
-      "n_majority": 400,
-      "point_seats": 56,
-      "point_has_majority": true
-    },
-    "de:afd|de:fdp|de:gruene|de:linke|de:spd|de:ssw": {
-      "parties": [
-        "de:afd",
-        "de:fdp",
-        "de:gruene",
-        "de:linke",
-        "de:spd",
-        "de:ssw"
-      ],
-      "majority_probability": 1.0,
-      "n_majority": 400,
-      "point_seats": 49,
-      "point_has_majority": true
-    },
-    "de:afd|de:cdu|de:fdp|de:gruene|de:linke|de:spd|de:ssw": {
-      "parties": [
-        "de:afd",
-        "de:cdu",
-        "de:fdp",
         "de:gruene",
         "de:linke",
         "de:spd",

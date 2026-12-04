@@ -53,8 +53,8 @@
         "de:gruene"
       ],
       "label": "Kenia",
-      "majority_probability": 0.9825,
-      "n_majority": 393,
+      "majority_probability": 0.98,
+      "n_majority": 392,
       "n_simulations": 400
     }
   ]
