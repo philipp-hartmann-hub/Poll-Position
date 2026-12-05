@@ -38,28 +38,28 @@
       "higher_share": 5.9281817730172595,
       "lower_party_id": "dawum:party:4",
       "lower_party_name": "Grüne",
-      "lower_share": 5.055520227359842,
-      "gap_points": 0.8726615456574178,
+      "lower_share": 5.0555202273598425,
+      "gap_points": 0.8726615456574169,
       "overtake_probability": 0.335
     },
     {
       "higher_party_id": "dawum:party:4",
       "higher_party_name": "Grüne",
-      "higher_share": 5.055520227359842,
+      "higher_share": 5.0555202273598425,
       "lower_party_id": "dawum:party:23",
       "lower_party_name": "BSW",
-      "lower_share": 4.533911528577385,
-      "gap_points": 0.5216086987824564,
+      "lower_share": 4.533911528577384,
+      "gap_points": 0.5216086987824582,
       "overtake_probability": 0.3875
     },
     {
       "higher_party_id": "dawum:party:23",
       "higher_party_name": "BSW",
-      "higher_share": 4.533911528577385,
+      "higher_share": 4.533911528577384,
       "lower_party_id": "dawum:party:3",
       "lower_party_name": "FDP",
       "lower_share": 2.1852964146246032,
-      "gap_points": 2.348615113952782,
+      "gap_points": 2.348615113952781,
       "overtake_probability": 0.06
     }
   ]

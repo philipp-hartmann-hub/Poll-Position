@@ -1,9 +1,61 @@
 {
   "parliament_id": "de_th_landtag",
-  "total": 96,
+  "total": 97,
   "limit": 20,
   "offset": 0,
   "surveys": [
+    {
+      "id": "dawum:survey:4401",
+      "institute_id": "dawum:institute:5",
+      "institute_name": "INSA",
+      "field_date_from": "2026-11-26",
+      "field_date_to": "2026-12-03",
+      "publication_date": "2026-12-04",
+      "sample_size": 1000,
+      "source_url": "https://dawum.de/",
+      "results": [
+        {
+          "party_id": "dawum:party:7",
+          "party_name": "AfD",
+          "share": 41.0
+        },
+        {
+          "party_id": "dawum:party:101",
+          "party_name": "CDU",
+          "share": 18.0
+        },
+        {
+          "party_id": "dawum:party:5",
+          "party_name": "Linke",
+          "share": 16.0
+        },
+        {
+          "party_id": "dawum:party:2",
+          "party_name": "SPD",
+          "share": 8.0
+        },
+        {
+          "party_id": "dawum:party:23",
+          "party_name": "BSW",
+          "share": 6.0
+        },
+        {
+          "party_id": "de:sonstige",
+          "party_name": "Sonstige",
+          "share": 5.0
+        },
+        {
+          "party_id": "dawum:party:4",
+          "party_name": "Grüne",
+          "share": 4.0
+        },
+        {
+          "party_id": "dawum:party:29",
+          "party_name": "Thüringen.Gerecht",
+          "share": 2.0
+        }
+      ]
+    },
     {
       "id": "dawum:survey:4373",
       "institute_id": "dawum:institute:5",
@@ -909,53 +961,6 @@
           "party_id": "dawum:party:4",
           "party_name": "Grüne",
           "share": 2.5
-        }
-      ]
-    },
-    {
-      "id": "dawum:survey:3535",
-      "institute_id": "dawum:institute:6",
-      "institute_name": "Forschungsgruppe Wahlen",
-      "field_date_from": "2024-08-05",
-      "field_date_to": "2024-08-08",
-      "publication_date": "2024-08-09",
-      "sample_size": 1015,
-      "source_url": "https://dawum.de/",
-      "results": [
-        {
-          "party_id": "dawum:party:7",
-          "party_name": "AfD",
-          "share": 30.0
-        },
-        {
-          "party_id": "dawum:party:101",
-          "party_name": "CDU",
-          "share": 21.0
-        },
-        {
-          "party_id": "dawum:party:23",
-          "party_name": "BSW",
-          "share": 19.0
-        },
-        {
-          "party_id": "dawum:party:5",
-          "party_name": "Linke",
-          "share": 15.0
-        },
-        {
-          "party_id": "dawum:party:2",
-          "party_name": "SPD",
-          "share": 7.0
-        },
-        {
-          "party_id": "de:sonstige",
-          "party_name": "Sonstige",
-          "share": 5.0
-        },
-        {
-          "party_id": "dawum:party:4",
-          "party_name": "Grüne",
-          "share": 3.0
         }
       ]
     }

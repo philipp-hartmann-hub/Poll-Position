@@ -4,16 +4,16 @@
   "seats": {
     "dawum:party:7": 40,
     "dawum:party:101": 18,
-    "dawum:party:5": 17,
+    "dawum:party:5": 16,
     "dawum:party:2": 8,
-    "dawum:party:23": 5
+    "dawum:party:23": 6
   },
   "seats_by_name": {
     "AfD": 40,
     "CDU": 18,
-    "Linke": 17,
+    "Linke": 16,
     "SPD": 8,
-    "BSW": 5
+    "BSW": 6
   },
   "reason": null
 }

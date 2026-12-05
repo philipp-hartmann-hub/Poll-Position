@@ -25,6 +25,10 @@
         {
           "as_of": "2026-10-27",
           "trend_share": 40.0
+        },
+        {
+          "as_of": "2026-12-03",
+          "trend_share": 41.0
         }
       ]
     },
@@ -50,6 +54,10 @@
         },
         {
           "as_of": "2026-10-27",
+          "trend_share": 18.0
+        },
+        {
+          "as_of": "2026-12-03",
           "trend_share": 18.0
         }
       ]
@@ -77,6 +85,10 @@
         {
           "as_of": "2026-10-27",
           "trend_share": 17.0
+        },
+        {
+          "as_of": "2026-12-03",
+          "trend_share": 16.0
         }
       ]
     },
@@ -98,11 +110,45 @@
         },
         {
           "as_of": "2026-06-30",
-          "trend_share": 6.000000000000001
+          "trend_share": 6.0
         },
         {
           "as_of": "2026-10-27",
           "trend_share": 8.0
+        },
+        {
+          "as_of": "2026-12-03",
+          "trend_share": 8.0
+        }
+      ]
+    },
+    {
+      "party_id": "dawum:party:23",
+      "party_name": "BSW",
+      "points": [
+        {
+          "as_of": "2025-12-09",
+          "trend_share": 7.0
+        },
+        {
+          "as_of": "2026-02-02",
+          "trend_share": 7.0
+        },
+        {
+          "as_of": "2026-04-07",
+          "trend_share": 7.0
+        },
+        {
+          "as_of": "2026-06-30",
+          "trend_share": 7.0
+        },
+        {
+          "as_of": "2026-10-27",
+          "trend_share": 5.0
+        },
+        {
+          "as_of": "2026-12-03",
+          "trend_share": 6.0
         }
       ]
     },
@@ -129,31 +175,9 @@
         {
           "as_of": "2026-10-27",
           "trend_share": 6.0
-        }
-      ]
-    },
-    {
-      "party_id": "dawum:party:23",
-      "party_name": "BSW",
-      "points": [
-        {
-          "as_of": "2025-12-09",
-          "trend_share": 7.0
         },
         {
-          "as_of": "2026-02-02",
-          "trend_share": 7.0
-        },
-        {
-          "as_of": "2026-04-07",
-          "trend_share": 7.0
-        },
-        {
-          "as_of": "2026-06-30",
-          "trend_share": 7.0
-        },
-        {
-          "as_of": "2026-10-27",
+          "as_of": "2026-12-03",
           "trend_share": 5.0
         }
       ]
@@ -181,6 +205,10 @@
         {
           "as_of": "2026-10-27",
           "trend_share": 4.0
+        },
+        {
+          "as_of": "2026-12-03",
+          "trend_share": 4.0
         }
       ]
     },
@@ -190,6 +218,10 @@
       "points": [
         {
           "as_of": "2026-10-27",
+          "trend_share": 2.0
+        },
+        {
+          "as_of": "2026-12-03",
           "trend_share": 2.0
         }
       ]
