@@ -5,31 +5,31 @@
     {
       "higher_party_id": "dawum:party:7",
       "higher_party_name": "AfD",
-      "higher_share": 40.861646298013646,
+      "higher_share": 40.86164629801365,
       "lower_party_id": "dawum:party:101",
       "lower_party_name": "CDU",
-      "lower_share": 18.001561582451025,
-      "gap_points": 22.86008471556262,
+      "lower_share": 18.00156158245103,
+      "gap_points": 22.860084715562625,
       "overtake_probability": 0.0
     },
     {
       "higher_party_id": "dawum:party:101",
       "higher_party_name": "CDU",
-      "higher_share": 18.001561582451025,
+      "higher_share": 18.00156158245103,
       "lower_party_id": "dawum:party:5",
       "lower_party_name": "Linke",
-      "lower_share": 16.1379475034473,
+      "lower_share": 16.137947503447304,
       "gap_points": 1.8636140790037246,
       "overtake_probability": 0.175
     },
     {
       "higher_party_id": "dawum:party:5",
       "higher_party_name": "Linke",
-      "higher_share": 16.1379475034473,
+      "higher_share": 16.137947503447304,
       "lower_party_id": "dawum:party:2",
       "lower_party_name": "SPD",
       "lower_share": 7.999225680201134,
-      "gap_points": 8.138721823246167,
+      "gap_points": 8.13872182324617,
       "overtake_probability": 0.0
     },
     {
@@ -48,18 +48,18 @@
       "higher_share": 5.862427339666051,
       "lower_party_id": "dawum:party:4",
       "lower_party_name": "Grüne",
-      "lower_share": 3.9999937790002393,
-      "gap_points": 1.8624335606658118,
+      "lower_share": 3.999993779000239,
+      "gap_points": 1.8624335606658122,
       "overtake_probability": 0.1675
     },
     {
       "higher_party_id": "dawum:party:4",
       "higher_party_name": "Grüne",
-      "higher_share": 3.9999937790002393,
+      "higher_share": 3.999993779000239,
       "lower_party_id": "dawum:party:29",
       "lower_party_name": "Thüringen.Gerecht",
       "lower_share": 2.0,
-      "gap_points": 1.9999937790002393,
+      "gap_points": 1.999993779000239,
       "overtake_probability": 0.1925
     }
   ]
