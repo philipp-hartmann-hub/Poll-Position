@@ -344,7 +344,16 @@
         "de:fdp"
       ],
       "default_government_label": "CDU + SPD + FDP",
-      "coalition_options": []
+      "coalition_options": [
+        {
+          "key": "de:afd",
+          "parties": [
+            "de:afd"
+          ],
+          "seats": 45,
+          "is_minimal_winning": true
+        }
+      ]
     },
     {
       "parliament_id": "de_sh_landtag",

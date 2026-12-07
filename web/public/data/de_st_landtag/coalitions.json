@@ -2,6 +2,15 @@
   "parliament_id": "de_st_landtag",
   "total_seats": 83,
   "majority_threshold": 42,
-  "excluded_by_rules": 15,
-  "coalitions": []
+  "excluded_by_rules": 0,
+  "coalitions": [
+    {
+      "parties": [
+        "de:afd"
+      ],
+      "seats": 45,
+      "is_minimal_winning": true,
+      "compatibility_span": 0.0
+    }
+  ]
 }

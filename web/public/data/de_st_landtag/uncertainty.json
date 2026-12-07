@@ -1,15 +1,15 @@
 {
   "parliament_id": "de_st_landtag",
   "n_simulations": 200,
-  "n_deadlock": 158,
+  "n_deadlock": 8,
   "mean_seats": {
-    "dawum:party:101": 21.05,
-    "dawum:party:2": 7.205,
-    "dawum:party:23": 0.64,
-    "dawum:party:3": 0.24,
-    "dawum:party:4": 3.765,
-    "dawum:party:5": 11.175,
-    "dawum:party:7": 38.925,
+    "dawum:party:101": 12.615,
+    "dawum:party:2": 8.23,
+    "dawum:party:23": 0.66,
+    "dawum:party:3": 0.19,
+    "dawum:party:4": 7.305,
+    "dawum:party:5": 9.37,
+    "dawum:party:7": 44.63,
     "de:sonstige": 0.0
   },
   "coalition_probabilities": [
@@ -17,8 +17,8 @@
       "parties": [
         "de:afd"
       ],
-      "majority_probability": 0.135,
-      "n_majority": 27,
+      "majority_probability": 0.9,
+      "n_majority": 180,
       "n_simulations": 200
     },
     {
@@ -36,32 +36,37 @@
     {
       "party_id": "de:afd",
       "probability": 1.0,
-      "n_simulations_considered": 42
+      "n_simulations_considered": 192
     },
     {
       "party_id": "de:bsw",
-      "probability": 0.35714285714285715,
-      "n_simulations_considered": 42
+      "probability": 0.0625,
+      "n_simulations_considered": 192
     },
     {
       "party_id": "de:cdu",
       "probability": 0.0,
-      "n_simulations_considered": 42
+      "n_simulations_considered": 192
+    },
+    {
+      "party_id": "de:fdp",
+      "probability": 0.0,
+      "n_simulations_considered": 192
     },
     {
       "party_id": "de:gruene",
       "probability": 0.0,
-      "n_simulations_considered": 42
+      "n_simulations_considered": 192
     },
     {
       "party_id": "de:linke",
       "probability": 0.0,
-      "n_simulations_considered": 42
+      "n_simulations_considered": 192
     },
     {
       "party_id": "de:spd",
       "probability": 0.0,
-      "n_simulations_considered": 42
+      "n_simulations_considered": 192
     }
   ],
   "party_id_to_canonical": {

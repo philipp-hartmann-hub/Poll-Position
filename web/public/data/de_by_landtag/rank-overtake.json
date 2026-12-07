@@ -5,11 +5,11 @@
     {
       "higher_party_id": "dawum:party:102",
       "higher_party_name": "CSU",
-      "higher_share": 36.48742843391714,
+      "higher_share": 36.48742843391713,
       "lower_party_id": "dawum:party:7",
       "lower_party_name": "AfD",
       "lower_share": 19.925181083276108,
-      "gap_points": 16.56224735064103,
+      "gap_points": 16.562247350641023,
       "overtake_probability": 0.0
     },
     {
@@ -38,38 +38,38 @@
       "higher_share": 10.318256206282456,
       "lower_party_id": "dawum:party:2",
       "lower_party_name": "SPD",
-      "lower_share": 6.962316525972193,
-      "gap_points": 3.3559396803102626,
+      "lower_share": 6.962316525972192,
+      "gap_points": 3.3559396803102635,
       "overtake_probability": 0.0275
     },
     {
       "higher_party_id": "dawum:party:2",
       "higher_party_name": "SPD",
-      "higher_share": 6.962316525972193,
+      "higher_share": 6.962316525972192,
       "lower_party_id": "dawum:party:5",
       "lower_party_name": "Linke",
-      "lower_share": 3.7123612472755534,
-      "gap_points": 3.24995527869664,
+      "lower_share": 3.712361247275553,
+      "gap_points": 3.2499552786966395,
       "overtake_probability": 0.02
     },
     {
       "higher_party_id": "dawum:party:5",
       "higher_party_name": "Linke",
-      "higher_share": 3.7123612472755534,
+      "higher_share": 3.712361247275553,
       "lower_party_id": "dawum:party:23",
       "lower_party_name": "BSW",
-      "lower_share": 2.8012157870064494,
+      "lower_share": 2.801215787006449,
       "gap_points": 0.911145460269104,
       "overtake_probability": 0.3025
     },
     {
       "higher_party_id": "dawum:party:23",
       "higher_party_name": "BSW",
-      "higher_share": 2.8012157870064494,
+      "higher_share": 2.801215787006449,
       "lower_party_id": "dawum:party:3",
       "lower_party_name": "FDP",
       "lower_share": 2.0,
-      "gap_points": 0.8012157870064494,
+      "gap_points": 0.8012157870064489,
       "overtake_probability": 0.3325
     },
     {
