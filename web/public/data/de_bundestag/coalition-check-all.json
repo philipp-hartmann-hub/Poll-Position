@@ -62,8 +62,8 @@
         "de:afd",
         "de:cdu_csu"
       ],
-      "majority_probability": 0.945,
-      "n_majority": 378,
+      "majority_probability": 0.9425,
+      "n_majority": 377,
       "point_seats": 345,
       "point_has_majority": true
     },
@@ -72,8 +72,8 @@
         "de:afd",
         "de:gruene"
       ],
-      "majority_probability": 0.3,
-      "n_majority": 120,
+      "majority_probability": 0.2925,
+      "n_majority": 117,
       "point_seats": 310,
       "point_has_majority": false
     },
@@ -229,8 +229,8 @@
         "de:gruene",
         "de:spd"
       ],
-      "majority_probability": 0.9825,
-      "n_majority": 393,
+      "majority_probability": 0.9875,
+      "n_majority": 395,
       "point_seats": 356,
       "point_has_majority": true
     },
@@ -240,8 +240,8 @@
         "de:gruene",
         "de:linke"
       ],
-      "majority_probability": 0.7475,
-      "n_majority": 299,
+      "majority_probability": 0.75,
+      "n_majority": 300,
       "point_seats": 329,
       "point_has_majority": true
     },
@@ -251,8 +251,8 @@
         "de:linke",
         "de:spd"
       ],
-      "majority_probability": 0.5175,
-      "n_majority": 207,
+      "majority_probability": 0.5275,
+      "n_majority": 211,
       "point_seats": 320,
       "point_has_majority": true
     },
@@ -262,8 +262,8 @@
         "de:linke",
         "de:spd"
       ],
-      "majority_probability": 0.005,
-      "n_majority": 2,
+      "majority_probability": 0.0075,
+      "n_majority": 3,
       "point_seats": 285,
       "point_has_majority": false
     },

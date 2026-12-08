@@ -28,38 +28,38 @@
       "higher_share": 16.001899439392115,
       "lower_party_id": "dawum:party:2",
       "lower_party_name": "SPD",
-      "lower_share": 13.001899439392119,
-      "gap_points": 2.9999999999999964,
+      "lower_share": 13.001899439392117,
+      "gap_points": 2.9999999999999982,
       "overtake_probability": 0.105
     },
     {
       "higher_party_id": "dawum:party:2",
       "higher_party_name": "SPD",
-      "higher_share": 13.001899439392119,
+      "higher_share": 13.001899439392117,
       "lower_party_id": "dawum:party:10",
       "lower_party_name": "SSW",
-      "lower_share": 5.999989206802298,
-      "gap_points": 7.001910232589821,
+      "lower_share": 5.999989206802297,
+      "gap_points": 7.00191023258982,
       "overtake_probability": 0.0
     },
     {
       "higher_party_id": "dawum:party:10",
       "higher_party_name": "SSW",
-      "higher_share": 5.999989206802298,
+      "higher_share": 5.999989206802297,
       "lower_party_id": "dawum:party:5",
       "lower_party_name": "Linke",
-      "lower_share": 5.001921025787521,
-      "gap_points": 0.9980681810147773,
+      "lower_share": 5.001921025787522,
+      "gap_points": 0.9980681810147756,
       "overtake_probability": 0.2825
     },
     {
       "higher_party_id": "dawum:party:5",
       "higher_party_name": "Linke",
-      "higher_share": 5.001921025787521,
+      "higher_share": 5.001921025787522,
       "lower_party_id": "dawum:party:3",
       "lower_party_name": "FDP",
       "lower_share": 4.001910232589819,
-      "gap_points": 1.0000107931977018,
+      "gap_points": 1.0000107931977027,
       "overtake_probability": 0.275
     }
   ]

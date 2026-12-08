@@ -1,6 +1,6 @@
 {
   "parliament_id": "de_rp_landtag",
-  "as_of": "2026-12-07",
+  "as_of": "2026-12-08",
   "parties": [
     {
       "parliament_id": "de_rp_landtag",
@@ -24,7 +24,7 @@
       "parliament_id": "de_rp_landtag",
       "party_id": "dawum:party:2",
       "party_name": "SPD",
-      "average_share": 19.01585337848284,
+      "average_share": 19.015853378482845,
       "n_surveys": 7,
       "swing": null,
       "trend_share": 19.0

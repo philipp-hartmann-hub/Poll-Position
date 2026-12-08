@@ -5,72 +5,72 @@
     {
       "higher_party_id": "dawum:party:7",
       "higher_party_name": "AfD",
-      "higher_share": 27.681954935698226,
+      "higher_share": 27.607350428343988,
       "lower_party_id": "dawum:party:1",
       "lower_party_name": "CDU/CSU",
-      "lower_share": 20.03866821115067,
-      "gap_points": 7.643286724547554,
+      "lower_share": 20.111494781833915,
+      "gap_points": 7.495855646510073,
       "overtake_probability": 0.0025
     },
     {
       "higher_party_id": "dawum:party:1",
       "higher_party_name": "CDU/CSU",
-      "higher_share": 20.03866821115067,
+      "higher_share": 20.111494781833915,
       "lower_party_id": "dawum:party:4",
       "lower_party_name": "Grüne",
-      "lower_share": 15.16254046117404,
-      "gap_points": 4.876127749976632,
+      "lower_share": 15.18172331345858,
+      "gap_points": 4.9297714683753355,
       "overtake_probability": 0.0125
     },
     {
       "higher_party_id": "dawum:party:4",
       "higher_party_name": "Grüne",
-      "higher_share": 15.16254046117404,
+      "higher_share": 15.18172331345858,
       "lower_party_id": "dawum:party:2",
       "lower_party_name": "SPD",
-      "lower_share": 13.881335520888763,
-      "gap_points": 1.281204940285276,
-      "overtake_probability": 0.2925
+      "lower_share": 13.934203446645068,
+      "gap_points": 1.2475198668135121,
+      "overtake_probability": 0.295
     },
     {
       "higher_party_id": "dawum:party:2",
       "higher_party_name": "SPD",
-      "higher_share": 13.881335520888763,
+      "higher_share": 13.934203446645068,
       "lower_party_id": "dawum:party:5",
       "lower_party_name": "Linke",
-      "lower_share": 10.232487552080663,
-      "gap_points": 3.6488479688081004,
-      "overtake_probability": 0.035
+      "lower_share": 10.162663599641373,
+      "gap_points": 3.7715398470036945,
+      "overtake_probability": 0.03
     },
     {
       "higher_party_id": "dawum:party:5",
       "higher_party_name": "Linke",
-      "higher_share": 10.232487552080663,
+      "higher_share": 10.162663599641373,
       "lower_party_id": "dawum:party:3",
       "lower_party_name": "FDP",
-      "lower_share": 4.120086354388312,
-      "gap_points": 6.112401197692351,
+      "lower_share": 4.137388001868539,
+      "gap_points": 6.0252755977728345,
       "overtake_probability": 0.0
     },
     {
       "higher_party_id": "dawum:party:3",
       "higher_party_name": "FDP",
-      "higher_share": 4.120086354388312,
+      "higher_share": 4.137388001868539,
       "lower_party_id": "dawum:party:23",
       "lower_party_name": "BSW",
-      "lower_share": 3.1668593648799814,
-      "gap_points": 0.9532269895083307,
-      "overtake_probability": 0.2925
+      "lower_share": 3.146726837411199,
+      "gap_points": 0.9906611644573395,
+      "overtake_probability": 0.285
     },
     {
       "higher_party_id": "dawum:party:23",
       "higher_party_name": "BSW",
-      "higher_share": 3.1668593648799814,
+      "higher_share": 3.146726837411199,
       "lower_party_id": "dawum:party:8",
       "lower_party_name": "Freie Wähler",
-      "lower_share": 1.000079345584738,
-      "gap_points": 2.1667800192952433,
-      "overtake_probability": 0.095
+      "lower_share": 1.0000793455847383,
+      "gap_points": 2.146647491826461,
+      "overtake_probability": 0.1
     }
   ]
 }

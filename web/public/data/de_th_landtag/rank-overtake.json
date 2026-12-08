@@ -5,11 +5,11 @@
     {
       "higher_party_id": "dawum:party:7",
       "higher_party_name": "AfD",
-      "higher_share": 40.861646298013646,
+      "higher_share": 40.86164629801365,
       "lower_party_id": "dawum:party:101",
       "lower_party_name": "CDU",
       "lower_share": 18.00156158245103,
-      "gap_points": 22.860084715562618,
+      "gap_points": 22.860084715562625,
       "overtake_probability": 0.0
     },
     {
@@ -38,28 +38,28 @@
       "higher_share": 7.999225680201134,
       "lower_party_id": "dawum:party:23",
       "lower_party_name": "BSW",
-      "lower_share": 5.862427339666052,
-      "gap_points": 2.1367983405350817,
+      "lower_share": 5.862427339666051,
+      "gap_points": 2.1367983405350826,
       "overtake_probability": 0.13
     },
     {
       "higher_party_id": "dawum:party:23",
       "higher_party_name": "BSW",
-      "higher_share": 5.862427339666052,
+      "higher_share": 5.862427339666051,
       "lower_party_id": "dawum:party:4",
       "lower_party_name": "Grüne",
-      "lower_share": 3.9999937790002393,
-      "gap_points": 1.8624335606658127,
+      "lower_share": 3.999993779000239,
+      "gap_points": 1.8624335606658122,
       "overtake_probability": 0.1675
     },
     {
       "higher_party_id": "dawum:party:4",
       "higher_party_name": "Grüne",
-      "higher_share": 3.9999937790002393,
+      "higher_share": 3.999993779000239,
       "lower_party_id": "dawum:party:29",
       "lower_party_name": "Thüringen.Gerecht",
       "lower_share": 2.0,
-      "gap_points": 1.9999937790002393,
+      "gap_points": 1.999993779000239,
       "overtake_probability": 0.1925
     }
   ]
