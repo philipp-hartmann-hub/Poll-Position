@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-11-16",
+  "as_of": "2026-12-08",
   "total_votes": 69,
   "majority_threshold": 35,
   "two_thirds_threshold": 46,
@@ -87,6 +87,18 @@
       "matches_federal": false
     },
     {
+      "key": "de:afd",
+      "label": "Alleinregierung (AfD)",
+      "parties_normalized": [
+        "de:afd"
+      ],
+      "votes": 4,
+      "parliament_ids": [
+        "de_st_landtag"
+      ],
+      "matches_federal": false
+    },
+    {
       "key": "de:spd+de:thueringen_gerecht+union",
       "label": "CDU + Thüringen.Gerecht + SPD",
       "parties_normalized": [
@@ -97,20 +109,6 @@
       "votes": 4,
       "parliament_ids": [
         "de_th_landtag"
-      ],
-      "matches_federal": false
-    },
-    {
-      "key": "de:fdp+de:spd+union",
-      "label": "Deutschland-Koalition",
-      "parties_normalized": [
-        "de:fdp",
-        "de:spd",
-        "union"
-      ],
-      "votes": 4,
-      "parliament_ids": [
-        "de_st_landtag"
       ],
       "matches_federal": false
     },
@@ -151,13 +149,13 @@
         "de_rp_landtag": "default",
         "de_sl_landtag": "default",
         "de_sn_landtag": "default",
-        "de_st_landtag": "abstain",
+        "de_st_landtag": "reject",
         "de_sh_landtag": "abstain",
         "de_th_landtag": "abstain"
       },
       "yes_votes": 24,
-      "no_votes": 0,
-      "abstain_votes": 45,
+      "no_votes": 4,
+      "abstain_votes": 41,
       "has_majority": false,
       "has_two_thirds": false
     },
@@ -185,13 +183,13 @@
         "de_rp_landtag": "default",
         "de_sl_landtag": "default",
         "de_sn_landtag": "default",
-        "de_st_landtag": "abstain",
+        "de_st_landtag": "reject",
         "de_sh_landtag": "default",
         "de_th_landtag": "abstain"
       },
       "yes_votes": 49,
-      "no_votes": 0,
-      "abstain_votes": 20,
+      "no_votes": 4,
+      "abstain_votes": 16,
       "has_majority": true,
       "has_two_thirds": true
     }

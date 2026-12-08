@@ -6,10 +6,12 @@
 # Mehrheiten: absolute Mehrheit 35/69, Zwei-Drittel 46/69.
 #
 # Regierungen: manuell gepflegt, KEINE Umfrage-Projektion.
-# Stand: 2026-11-16 (MV: Rot-Rot-Grün unter SPD; TH: CDU + Thüringen.Gerecht + SPD
-# nach BSW-Fraktionsbruch Sept. 2026; übrige Länder unverändert ggü. Aug. 2026).
+# Stand: 2026-12-08 (ST: AfD-Minderheitsregierung unter MP Ulrich Siegmund, gewählt
+# am 08.12.2026 im 2. Wahlgang mit 44/83 Stimmen; MV: Rot-Rot-Grün unter SPD;
+# TH: CDU + Thüringen.Gerecht + SPD nach BSW-Fraktionsbruch Sept. 2026;
+# übrige Länder unverändert ggü. Aug. 2026).
 
-stand: "2026-11-16"
+stand: "2026-12-08"
 votes_total: 69
 majority_simple: 35
 majority_two_thirds: 46
@@ -24,6 +26,7 @@ sources:
   - "https://www.bundesrat.de/DE/bundesrat/verteilung/verteilung.html"
   - "Handbuch des Bundesrates, Band 1 (2025), Art. 51 Abs. 2 GG — Stimmenverteilung"
   - "https://de.wikipedia.org/wiki/Liste_der_Ministerpräsidenten_der_deutschen_Länder (Stand 28.07.2026)"
+  - "https://www.landtag.sachsen-anhalt.de/artikel/ulrich-siegmund-afd-ist-ministerpraesident (ST, 08.12.2026)"
 
 states:
   - parliament_id: de_bw_landtag
@@ -107,8 +110,8 @@ states:
   - parliament_id: de_st_landtag
     name: Sachsen-Anhalt
     votes: 4
-    government_parties: [de:cdu, de:spd, de:fdp]
-    government_label: "CDU + SPD + FDP"
+    government_parties: [de:afd]
+    government_label: "AfD (Minderheitsregierung)"
 
   - parliament_id: de_sh_landtag
     name: Schleswig-Holstein
