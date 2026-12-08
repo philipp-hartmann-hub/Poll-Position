@@ -1,10 +1,11 @@
 {
-  "as_of": "2026-11-16",
+  "as_of": "2026-12-08",
   "disclaimer": "Basierend auf den aktuell amtierenden Landesregierungen (Stand siehe Datum), nicht auf Umfragen-Projektionen der Landtage — die kannst du über die Dropdowns selbst durchspielen.",
   "sources": [
     "https://www.bundesrat.de/DE/bundesrat/verteilung/verteilung.html",
     "Handbuch des Bundesrates, Band 1 (2025), Art. 51 Abs. 2 GG — Stimmenverteilung",
-    "https://de.wikipedia.org/wiki/Liste_der_Ministerpräsidenten_der_deutschen_Länder (Stand 28.07.2026)"
+    "https://de.wikipedia.org/wiki/Liste_der_Ministerpräsidenten_der_deutschen_Länder (Stand 28.07.2026)",
+    "https://www.landtag.sachsen-anhalt.de/artikel/ulrich-siegmund-afd-ist-ministerpraesident (ST, 08.12.2026)"
   ],
   "total_votes": 69,
   "majority_threshold": 35,
@@ -339,11 +340,9 @@
       "name": "Sachsen-Anhalt",
       "votes": 4,
       "default_government": [
-        "de:cdu",
-        "de:spd",
-        "de:fdp"
+        "de:afd"
       ],
-      "default_government_label": "CDU + SPD + FDP",
+      "default_government_label": "AfD (Minderheitsregierung)",
       "coalition_options": [
         {
           "key": "de:afd",
