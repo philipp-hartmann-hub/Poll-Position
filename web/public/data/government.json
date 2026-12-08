@@ -9,6 +9,10 @@
   },
   "known_parties": [
     {
+      "id": "de:afd",
+      "label": "AfD"
+    },
+    {
       "id": "de:cdu",
       "label": "CDU"
     },
@@ -19,10 +23,6 @@
     {
       "id": "de:csu",
       "label": "CSU"
-    },
-    {
-      "id": "de:fdp",
-      "label": "FDP"
     },
     {
       "id": "de:fw",
