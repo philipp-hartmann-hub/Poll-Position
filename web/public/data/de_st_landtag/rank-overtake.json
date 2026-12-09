@@ -38,18 +38,18 @@
       "higher_share": 8.940770689424646,
       "lower_party_id": "dawum:party:4",
       "lower_party_name": "Grüne",
-      "lower_share": 7.866565293137992,
-      "gap_points": 1.0742053962866542,
+      "lower_share": 7.866565293137991,
+      "gap_points": 1.0742053962866551,
       "overtake_probability": 0.285
     },
     {
       "higher_party_id": "dawum:party:4",
       "higher_party_name": "Grüne",
-      "higher_share": 7.866565293137992,
+      "higher_share": 7.866565293137991,
       "lower_party_id": "dawum:party:23",
       "lower_party_name": "BSW",
       "lower_share": 3.996268557052963,
-      "gap_points": 3.8702967360850287,
+      "gap_points": 3.8702967360850278,
       "overtake_probability": 0.0175
     },
     {

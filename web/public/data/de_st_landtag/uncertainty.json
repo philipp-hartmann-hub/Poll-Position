@@ -20,16 +20,6 @@
       "majority_probability": 0.9,
       "n_majority": 180,
       "n_simulations": 200
-    },
-    {
-      "parties": [
-        "de:cdu",
-        "de:spd",
-        "de:fdp"
-      ],
-      "majority_probability": 0.0,
-      "n_majority": 0,
-      "n_simulations": 200
     }
   ],
   "party_indispensability": [
@@ -80,11 +70,9 @@
     "de:sonstige": "de:sonstige"
   },
   "current_government_parties": [
-    "de:cdu",
-    "de:spd",
-    "de:fdp"
+    "de:afd"
   ],
-  "current_government_label": "CDU + SPD + FDP",
-  "current_government_majority_probability": 0.0,
+  "current_government_label": "AfD (Minderheitsregierung)",
+  "current_government_majority_probability": 0.9,
   "current_government_missing_parties": []
 }

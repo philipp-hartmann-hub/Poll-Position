@@ -5,21 +5,21 @@
     {
       "higher_party_id": "dawum:party:102",
       "higher_party_name": "CSU",
-      "higher_share": 36.48742843391714,
+      "higher_share": 36.487428433917124,
       "lower_party_id": "dawum:party:7",
       "lower_party_name": "AfD",
-      "lower_share": 19.925181083276108,
-      "gap_points": 16.56224735064103,
+      "lower_share": 19.925181083276104,
+      "gap_points": 16.56224735064102,
       "overtake_probability": 0.0
     },
     {
       "higher_party_id": "dawum:party:7",
       "higher_party_name": "AfD",
-      "higher_share": 19.925181083276108,
+      "higher_share": 19.925181083276104,
       "lower_party_id": "dawum:party:4",
       "lower_party_name": "Grüne",
       "lower_share": 13.971566516875386,
-      "gap_points": 5.953614566400722,
+      "gap_points": 5.953614566400718,
       "overtake_probability": 0.005
     },
     {
@@ -48,28 +48,28 @@
       "higher_share": 6.962316525972193,
       "lower_party_id": "dawum:party:5",
       "lower_party_name": "Linke",
-      "lower_share": 3.712361247275553,
-      "gap_points": 3.2499552786966404,
+      "lower_share": 3.7123612472755525,
+      "gap_points": 3.249955278696641,
       "overtake_probability": 0.02
     },
     {
       "higher_party_id": "dawum:party:5",
       "higher_party_name": "Linke",
-      "higher_share": 3.712361247275553,
+      "higher_share": 3.7123612472755525,
       "lower_party_id": "dawum:party:23",
       "lower_party_name": "BSW",
-      "lower_share": 2.8012157870064494,
+      "lower_share": 2.801215787006449,
       "gap_points": 0.9111454602691036,
       "overtake_probability": 0.3025
     },
     {
       "higher_party_id": "dawum:party:23",
       "higher_party_name": "BSW",
-      "higher_share": 2.8012157870064494,
+      "higher_share": 2.801215787006449,
       "lower_party_id": "dawum:party:3",
       "lower_party_name": "FDP",
       "lower_share": 2.0,
-      "gap_points": 0.8012157870064494,
+      "gap_points": 0.8012157870064489,
       "overtake_probability": 0.3325
     },
     {

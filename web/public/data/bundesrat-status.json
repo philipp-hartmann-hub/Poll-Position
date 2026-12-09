@@ -577,11 +577,9 @@
         "votes": 4,
         "stance": "yes",
         "government": [
-          "de:cdu",
-          "de:spd",
-          "de:fdp"
+          "de:afd"
         ],
-        "government_label": "CDU + SPD + FDP",
+        "government_label": "AfD (Minderheitsregierung)",
         "source": "default"
       },
       {

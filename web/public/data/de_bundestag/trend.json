@@ -7,10 +7,6 @@
       "party_name": "AfD",
       "points": [
         {
-          "as_of": "2025-12-08",
-          "trend_share": 25.90828272902179
-        },
-        {
           "as_of": "2025-12-09",
           "trend_share": 25.906185579704903
         },
@@ -660,10 +656,6 @@
       "party_id": "dawum:party:1",
       "party_name": "CDU/CSU",
       "points": [
-        {
-          "as_of": "2025-12-08",
-          "trend_share": 24.884576110627766
-        },
         {
           "as_of": "2025-12-09",
           "trend_share": 24.861336346791948
@@ -1315,10 +1307,6 @@
       "party_name": "Grüne",
       "points": [
         {
-          "as_of": "2025-12-08",
-          "trend_share": 11.7070779643246
-        },
-        {
           "as_of": "2025-12-09",
           "trend_share": 11.722042753266653
         },
@@ -1968,10 +1956,6 @@
       "party_id": "dawum:party:2",
       "party_name": "SPD",
       "points": [
-        {
-          "as_of": "2025-12-08",
-          "trend_share": 14.077506933339889
-        },
         {
           "as_of": "2025-12-09",
           "trend_share": 14.05268943992651
@@ -2623,10 +2607,6 @@
       "party_name": "Linke",
       "points": [
         {
-          "as_of": "2025-12-08",
-          "trend_share": 10.659607937550792
-        },
-        {
           "as_of": "2025-12-09",
           "trend_share": 10.67398435423022
         },
@@ -3276,10 +3256,6 @@
       "party_id": "de:sonstige",
       "party_name": "Sonstige",
       "points": [
-        {
-          "as_of": "2025-12-08",
-          "trend_share": 5.817337055597917
-        },
         {
           "as_of": "2025-12-09",
           "trend_share": 5.829748774493116
@@ -3931,10 +3907,6 @@
       "party_name": "FDP",
       "points": [
         {
-          "as_of": "2025-12-08",
-          "trend_share": 3.5551632895937293
-        },
-        {
           "as_of": "2025-12-09",
           "trend_share": 3.558548025190996
         },
@@ -4560,10 +4532,6 @@
       "party_id": "dawum:party:23",
       "party_name": "BSW",
       "points": [
-        {
-          "as_of": "2025-12-08",
-          "trend_share": 3.7139066989259506
-        },
         {
           "as_of": "2025-12-09",
           "trend_share": 3.7145425141550836
