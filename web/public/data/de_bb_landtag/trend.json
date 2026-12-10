@@ -21,6 +21,10 @@
         {
           "as_of": "2026-10-06",
           "trend_share": 40.0
+        },
+        {
+          "as_of": "2026-12-07",
+          "trend_share": 38.0
         }
       ]
     },
@@ -43,6 +47,10 @@
         {
           "as_of": "2026-10-06",
           "trend_share": 20.0
+        },
+        {
+          "as_of": "2026-12-07",
+          "trend_share": 23.0
         }
       ]
     },
@@ -56,7 +64,7 @@
         },
         {
           "as_of": "2026-03-18",
-          "trend_share": 13.999999999999998
+          "trend_share": 14.0
         },
         {
           "as_of": "2026-06-22",
@@ -65,6 +73,10 @@
         {
           "as_of": "2026-10-06",
           "trend_share": 9.0
+        },
+        {
+          "as_of": "2026-12-07",
+          "trend_share": 11.0
         }
       ]
     },
@@ -78,7 +90,7 @@
         },
         {
           "as_of": "2026-03-18",
-          "trend_share": 6.999999999999999
+          "trend_share": 7.0
         },
         {
           "as_of": "2026-06-22",
@@ -87,50 +99,10 @@
         {
           "as_of": "2026-10-06",
           "trend_share": 9.0
-        }
-      ]
-    },
-    {
-      "party_id": "de:sonstige",
-      "party_name": "Sonstige",
-      "points": [
-        {
-          "as_of": "2026-01-14",
-          "trend_share": 7.0
         },
         {
-          "as_of": "2026-03-18",
-          "trend_share": 8.0
-        },
-        {
-          "as_of": "2026-06-22",
-          "trend_share": 7.0
-        },
-        {
-          "as_of": "2026-10-06",
-          "trend_share": 8.0
-        }
-      ]
-    },
-    {
-      "party_id": "dawum:party:23",
-      "party_name": "BSW",
-      "points": [
-        {
-          "as_of": "2026-01-14",
-          "trend_share": 8.0
-        },
-        {
-          "as_of": "2026-03-18",
-          "trend_share": 8.0
-        },
-        {
-          "as_of": "2026-06-22",
-          "trend_share": 4.0
-        },
-        {
-          "as_of": "2026-10-06",
-          "trend_share": 7.0
+          "as_of": "2026-12-07",
+          "trend_share": 10.0
         }
       ]
     },
@@ -153,6 +125,62 @@
         {
           "as_of": "2026-10-06",
           "trend_share": 7.0
+        },
+        {
+          "as_of": "2026-12-07",
+          "trend_share": 7.0
+        }
+      ]
+    },
+    {
+      "party_id": "de:sonstige",
+      "party_name": "Sonstige",
+      "points": [
+        {
+          "as_of": "2026-01-14",
+          "trend_share": 6.999999999999999
+        },
+        {
+          "as_of": "2026-03-18",
+          "trend_share": 8.0
+        },
+        {
+          "as_of": "2026-06-22",
+          "trend_share": 7.0
+        },
+        {
+          "as_of": "2026-10-06",
+          "trend_share": 8.0
+        },
+        {
+          "as_of": "2026-12-07",
+          "trend_share": 7.0
+        }
+      ]
+    },
+    {
+      "party_id": "dawum:party:23",
+      "party_name": "BSW",
+      "points": [
+        {
+          "as_of": "2026-01-14",
+          "trend_share": 8.0
+        },
+        {
+          "as_of": "2026-03-18",
+          "trend_share": 8.0
+        },
+        {
+          "as_of": "2026-06-22",
+          "trend_share": 4.0
+        },
+        {
+          "as_of": "2026-10-06",
+          "trend_share": 7.0
+        },
+        {
+          "as_of": "2026-12-07",
+          "trend_share": 4.0
         }
       ]
     }

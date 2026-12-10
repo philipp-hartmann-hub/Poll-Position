@@ -1,49 +1,49 @@
 {
   "parliament_id": "de_bb_landtag",
-  "as_of": "2026-12-09",
+  "as_of": "2026-12-10",
   "parties": [
     {
       "parliament_id": "de_bb_landtag",
       "party_id": "dawum:party:7",
       "party_name": "AfD",
-      "average_share": 39.98283392509121,
-      "n_surveys": 4,
+      "average_share": 38.08213543934942,
+      "n_surveys": 5,
       "swing": null,
-      "trend_share": 40.0
+      "trend_share": 38.0
     },
     {
       "parliament_id": "de_bb_landtag",
       "party_id": "dawum:party:2",
       "party_name": "SPD",
-      "average_share": 20.01144604272495,
-      "n_surveys": 4,
+      "average_share": 22.87620436124576,
+      "n_surveys": 5,
       "swing": null,
-      "trend_share": 20.0
+      "trend_share": 23.0
     },
     {
       "parliament_id": "de_bb_landtag",
       "party_id": "dawum:party:101",
       "party_name": "CDU",
-      "average_share": 9.01711699774305,
-      "n_surveys": 4,
+      "average_share": 10.917862527714528,
+      "n_surveys": 5,
       "swing": null,
-      "trend_share": 9.0
+      "trend_share": 11.0
     },
     {
       "parliament_id": "de_bb_landtag",
       "party_id": "dawum:party:5",
       "party_name": "Linke",
-      "average_share": 9.016791392654651,
-      "n_surveys": 4,
+      "average_share": 9.959272297132635,
+      "n_surveys": 5,
       "swing": null,
-      "trend_share": 9.0
+      "trend_share": 10.0
     },
     {
       "parliament_id": "de_bb_landtag",
       "party_id": "dawum:party:4",
       "party_name": "Grüne",
-      "average_share": 6.9942779750304025,
-      "n_surveys": 4,
+      "average_share": 6.9997629750888875,
+      "n_surveys": 5,
       "swing": null,
       "trend_share": 7.0
     },
@@ -51,19 +51,19 @@
       "parliament_id": "de_bb_landtag",
       "party_id": "dawum:party:23",
       "party_name": "BSW",
-      "average_share": 6.983163515751116,
-      "n_surveys": 4,
+      "average_share": 4.123572349109427,
+      "n_surveys": 5,
       "swing": null,
-      "trend_share": 7.0
+      "trend_share": 4.0
     },
     {
       "parliament_id": "de_bb_landtag",
       "party_id": "de:sonstige",
       "party_name": "Sonstige",
-      "average_share": 7.994370151004623,
-      "n_surveys": 4,
-      "swing": 3.374370151004623,
-      "trend_share": 8.0
+      "average_share": 7.041190050359342,
+      "n_surveys": 5,
+      "swing": 2.4211900503593418,
+      "trend_share": 7.0
     }
   ]
 }

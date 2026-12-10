@@ -5,11 +5,11 @@
     {
       "higher_party_id": "dawum:party:101",
       "higher_party_name": "CDU",
-      "higher_share": 28.0009807014219,
+      "higher_share": 28.000980701421895,
       "lower_party_id": "dawum:party:7",
       "lower_party_name": "AfD",
       "lower_share": 23.990521650084474,
-      "gap_points": 4.010459051337424,
+      "gap_points": 4.0104590513374205,
       "overtake_probability": 0.0275
     },
     {

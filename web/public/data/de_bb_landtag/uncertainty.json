@@ -1,34 +1,17 @@
 {
   "parliament_id": "de_bb_landtag",
   "n_simulations": 200,
-  "n_deadlock": 76,
+  "n_deadlock": 191,
   "mean_seats": {
-    "dawum:party:101": 8.59,
-    "dawum:party:2": 19.28,
-    "dawum:party:23": 6.29,
-    "dawum:party:4": 6.455,
-    "dawum:party:5": 8.74,
-    "dawum:party:7": 38.645,
+    "dawum:party:101": 10.685,
+    "dawum:party:2": 22.405,
+    "dawum:party:23": 1.05,
+    "dawum:party:4": 6.575,
+    "dawum:party:5": 9.8,
+    "dawum:party:7": 37.485,
     "de:sonstige": 0.0
   },
   "coalition_probabilities": [
-    {
-      "parties": [
-        "de:bsw",
-        "de:afd"
-      ],
-      "majority_probability": 0.595,
-      "n_majority": 119,
-      "n_simulations": 200
-    },
-    {
-      "parties": [
-        "de:afd"
-      ],
-      "majority_probability": 0.005,
-      "n_majority": 1,
-      "n_simulations": 200
-    },
     {
       "parties": [
         "de:cdu",
@@ -42,33 +25,33 @@
   "party_indispensability": [
     {
       "party_id": "de:bsw",
-      "probability": 0.9919354838709677,
-      "n_simulations_considered": 124
-    },
-    {
-      "party_id": "de:afd",
-      "probability": 0.967741935483871,
-      "n_simulations_considered": 124
+      "probability": 1.0,
+      "n_simulations_considered": 9
     },
     {
       "party_id": "de:gruene",
-      "probability": 0.03225806451612903,
-      "n_simulations_considered": 124
-    },
-    {
-      "party_id": "de:linke",
-      "probability": 0.03225806451612903,
-      "n_simulations_considered": 124
+      "probability": 1.0,
+      "n_simulations_considered": 9
     },
     {
       "party_id": "de:spd",
-      "probability": 0.03225806451612903,
-      "n_simulations_considered": 124
+      "probability": 1.0,
+      "n_simulations_considered": 9
     },
     {
       "party_id": "de:cdu",
+      "probability": 0.7777777777777778,
+      "n_simulations_considered": 9
+    },
+    {
+      "party_id": "de:afd",
       "probability": 0.0,
-      "n_simulations_considered": 124
+      "n_simulations_considered": 9
+    },
+    {
+      "party_id": "de:linke",
+      "probability": 0.0,
+      "n_simulations_considered": 9
     }
   ],
   "party_id_to_canonical": {
