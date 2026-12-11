@@ -5,21 +5,21 @@
     {
       "higher_party_id": "dawum:party:7",
       "higher_party_name": "AfD",
-      "higher_share": 47.658007320762366,
+      "higher_share": 47.65800732076237,
       "lower_party_id": "dawum:party:101",
       "lower_party_name": "CDU",
-      "lower_share": 13.515896598113976,
-      "gap_points": 34.14211072264839,
+      "lower_share": 13.515896598113978,
+      "gap_points": 34.1421107226484,
       "overtake_probability": 0.0
     },
     {
       "higher_party_id": "dawum:party:101",
       "higher_party_name": "CDU",
-      "higher_share": 13.515896598113976,
+      "higher_share": 13.515896598113978,
       "lower_party_id": "dawum:party:5",
       "lower_party_name": "Linke",
       "lower_share": 10.112943925892385,
-      "gap_points": 3.4029526722215913,
+      "gap_points": 3.402952672221593,
       "overtake_probability": 0.1
     },
     {
@@ -38,27 +38,27 @@
       "higher_share": 8.940770689424644,
       "lower_party_id": "dawum:party:4",
       "lower_party_name": "Grüne",
-      "lower_share": 7.866565293137991,
-      "gap_points": 1.0742053962866533,
+      "lower_share": 7.866565293137992,
+      "gap_points": 1.0742053962866525,
       "overtake_probability": 0.285
     },
     {
       "higher_party_id": "dawum:party:4",
       "higher_party_name": "Grüne",
-      "higher_share": 7.866565293137991,
+      "higher_share": 7.866565293137992,
       "lower_party_id": "dawum:party:23",
       "lower_party_name": "BSW",
-      "lower_share": 3.9962685570529626,
-      "gap_points": 3.870296736085028,
+      "lower_share": 3.996268557052963,
+      "gap_points": 3.8702967360850287,
       "overtake_probability": 0.0175
     },
     {
       "higher_party_id": "dawum:party:23",
       "higher_party_name": "BSW",
-      "higher_share": 3.9962685570529626,
+      "higher_share": 3.996268557052963,
       "lower_party_id": "dawum:party:3",
       "lower_party_name": "FDP",
-      "lower_share": 2.893219375301578,
+      "lower_share": 2.8932193753015785,
       "gap_points": 1.1030491817513846,
       "overtake_probability": 0.24
     }

@@ -7,10 +7,6 @@
       "party_name": "CSU",
       "points": [
         {
-          "as_of": "2025-12-10",
-          "trend_share": 37.89741038905243
-        },
-        {
           "as_of": "2025-12-11",
           "trend_share": 37.89700292937625
         },
@@ -84,10 +80,6 @@
       "party_id": "dawum:party:7",
       "party_name": "AfD",
       "points": [
-        {
-          "as_of": "2025-12-10",
-          "trend_share": 20.401726407298383
-        },
         {
           "as_of": "2025-12-11",
           "trend_share": 20.401998047082504
@@ -163,10 +155,6 @@
       "party_name": "Grüne",
       "points": [
         {
-          "as_of": "2025-12-10",
-          "trend_share": 12.000000000000002
-        },
-        {
           "as_of": "2025-12-11",
           "trend_share": 12.0
         },
@@ -240,10 +228,6 @@
       "party_id": "dawum:party:8",
       "party_name": "Freie Wähler",
       "points": [
-        {
-          "as_of": "2025-12-10",
-          "trend_share": 10.0
-        },
         {
           "as_of": "2025-12-11",
           "trend_share": 10.0
@@ -319,10 +303,6 @@
       "party_name": "SPD",
       "points": [
         {
-          "as_of": "2025-12-10",
-          "trend_share": 7.401726407298381
-        },
-        {
           "as_of": "2025-12-11",
           "trend_share": 7.401998047082502
         },
@@ -396,10 +376,6 @@
       "party_id": "dawum:party:5",
       "party_name": "Linke",
       "points": [
-        {
-          "as_of": "2025-12-10",
-          "trend_share": 3.7008632036491904
-        },
         {
           "as_of": "2025-12-11",
           "trend_share": 3.700999023541251
@@ -475,10 +451,6 @@
       "party_name": "Sonstige",
       "points": [
         {
-          "as_of": "2025-12-10",
-          "trend_share": 4.598273592701619
-        },
-        {
           "as_of": "2025-12-11",
           "trend_share": 4.598001952917497
         },
@@ -553,10 +525,6 @@
       "party_name": "BSW",
       "points": [
         {
-          "as_of": "2025-12-10",
-          "trend_share": 2.0
-        },
-        {
           "as_of": "2025-12-11",
           "trend_share": 2.0
         },
@@ -618,10 +586,6 @@
       "party_id": "dawum:party:3",
       "party_name": "FDP",
       "points": [
-        {
-          "as_of": "2025-12-10",
-          "trend_share": 2.0
-        },
         {
           "as_of": "2025-12-11",
           "trend_share": 2.0
