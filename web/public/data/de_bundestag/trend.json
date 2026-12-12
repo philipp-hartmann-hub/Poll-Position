@@ -7,10 +7,6 @@
       "party_name": "AfD",
       "points": [
         {
-          "as_of": "2025-12-11",
-          "trend_share": 25.901663664479315
-        },
-        {
           "as_of": "2025-12-12",
           "trend_share": 25.89906263948042
         },
@@ -656,10 +652,6 @@
       "party_id": "dawum:party:1",
       "party_name": "CDU/CSU",
       "points": [
-        {
-          "as_of": "2025-12-11",
-          "trend_share": 24.81921321053431
-        },
         {
           "as_of": "2025-12-12",
           "trend_share": 24.799371375346162
@@ -1307,10 +1299,6 @@
       "party_name": "Grüne",
       "points": [
         {
-          "as_of": "2025-12-11",
-          "trend_share": 11.747122035341825
-        },
-        {
           "as_of": "2025-12-12",
           "trend_share": 11.757929695478952
         },
@@ -1956,10 +1944,6 @@
       "party_id": "dawum:party:2",
       "party_name": "SPD",
       "points": [
-        {
-          "as_of": "2025-12-11",
-          "trend_share": 14.008126732988558
-        },
         {
           "as_of": "2025-12-12",
           "trend_share": 13.987355593479215
@@ -2607,10 +2591,6 @@
       "party_name": "Linke",
       "points": [
         {
-          "as_of": "2025-12-11",
-          "trend_share": 10.702052066438206
-        },
-        {
           "as_of": "2025-12-12",
           "trend_share": 10.716407678147137
         },
@@ -3256,10 +3236,6 @@
       "party_id": "de:sonstige",
       "party_name": "Sonstige",
       "points": [
-        {
-          "as_of": "2025-12-11",
-          "trend_share": 5.861410000199707
-        },
         {
           "as_of": "2025-12-12",
           "trend_share": 5.881289145006066

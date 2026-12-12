@@ -1,12 +1,12 @@
 {
   "parliament_id": "de_st_landtag",
-  "as_of": "2026-12-11",
+  "as_of": "2026-12-12",
   "parties": [
     {
       "parliament_id": "de_st_landtag",
       "party_id": "dawum:party:7",
       "party_name": "AfD",
-      "average_share": 47.65800732076237,
+      "average_share": 47.65800732076236,
       "n_surveys": 16,
       "swing": null,
       "trend_share": 48.0
@@ -15,7 +15,7 @@
       "parliament_id": "de_st_landtag",
       "party_id": "dawum:party:101",
       "party_name": "CDU",
-      "average_share": 13.515896598113978,
+      "average_share": 13.515896598113976,
       "n_surveys": 16,
       "swing": null,
       "trend_share": 13.0
@@ -24,7 +24,7 @@
       "parliament_id": "de_st_landtag",
       "party_id": "dawum:party:5",
       "party_name": "Linke",
-      "average_share": 10.112943925892385,
+      "average_share": 10.112943925892386,
       "n_surveys": 16,
       "swing": null,
       "trend_share": 10.0
@@ -42,7 +42,7 @@
       "parliament_id": "de_st_landtag",
       "party_id": "dawum:party:4",
       "party_name": "Grüne",
-      "average_share": 7.866565293137992,
+      "average_share": 7.86656529313799,
       "n_surveys": 16,
       "swing": null,
       "trend_share": 8.0
@@ -51,7 +51,7 @@
       "parliament_id": "de_st_landtag",
       "party_id": "dawum:party:23",
       "party_name": "BSW",
-      "average_share": 3.996268557052963,
+      "average_share": 3.9962685570529626,
       "n_surveys": 16,
       "swing": null,
       "trend_share": 4.0
@@ -60,7 +60,7 @@
       "parliament_id": "de_st_landtag",
       "party_id": "dawum:party:3",
       "party_name": "FDP",
-      "average_share": 2.8932193753015785,
+      "average_share": 2.893219375301578,
       "n_surveys": 13,
       "swing": null,
       "trend_share": 2.781415027109525
@@ -69,9 +69,9 @@
       "parliament_id": "de_st_landtag",
       "party_id": "de:sonstige",
       "party_name": "Sonstige",
-      "average_share": 7.757491059764565,
+      "average_share": 7.757491059764564,
       "n_surveys": 16,
-      "swing": 4.657491059764565,
+      "swing": 4.657491059764563,
       "trend_share": 8.0
     }
   ]
