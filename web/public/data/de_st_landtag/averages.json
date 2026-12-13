@@ -1,12 +1,12 @@
 {
   "parliament_id": "de_st_landtag",
-  "as_of": "2026-12-12",
+  "as_of": "2026-12-13",
   "parties": [
     {
       "parliament_id": "de_st_landtag",
       "party_id": "dawum:party:7",
       "party_name": "AfD",
-      "average_share": 47.65800732076236,
+      "average_share": 47.658007320762366,
       "n_surveys": 16,
       "swing": null,
       "trend_share": 48.0

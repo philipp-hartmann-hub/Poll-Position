@@ -1,6 +1,6 @@
 {
   "parliament_id": "de_by_landtag",
-  "as_of": "2026-12-12",
+  "as_of": "2026-12-13",
   "parties": [
     {
       "parliament_id": "de_by_landtag",
@@ -24,7 +24,7 @@
       "parliament_id": "de_by_landtag",
       "party_id": "dawum:party:4",
       "party_name": "Grüne",
-      "average_share": 13.97156662204366,
+      "average_share": 13.971566622043659,
       "n_surveys": 16,
       "swing": null,
       "trend_share": 14.0
@@ -33,7 +33,7 @@
       "parliament_id": "de_by_landtag",
       "party_id": "dawum:party:8",
       "party_name": "Freie Wähler",
-      "average_share": 10.318256223259036,
+      "average_share": 10.318256223259034,
       "n_surveys": 16,
       "swing": null,
       "trend_share": 10.0
@@ -42,7 +42,7 @@
       "parliament_id": "de_by_landtag",
       "party_id": "dawum:party:2",
       "party_name": "SPD",
-      "average_share": 6.96231650252573,
+      "average_share": 6.962316502525729,
       "n_surveys": 16,
       "swing": null,
       "trend_share": 7.0
@@ -51,7 +51,7 @@
       "parliament_id": "de_by_landtag",
       "party_id": "dawum:party:5",
       "party_name": "Linke",
-      "average_share": 3.7123612478852643,
+      "average_share": 3.712361247885265,
       "n_surveys": 16,
       "swing": null,
       "trend_share": 4.0
