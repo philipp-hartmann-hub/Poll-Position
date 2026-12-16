@@ -7,7 +7,7 @@
     {
       "party_id": "dawum:party:101",
       "party_name": "CDU",
-      "average_share": 21.003134361070124,
+      "average_share": 21.00313436107012,
       "threshold_percent": 5.0,
       "probability_strongest": 0.675,
       "probability_above_threshold": 1.0,
@@ -43,7 +43,7 @@
     {
       "party_id": "dawum:party:5",
       "party_name": "Linke",
-      "average_share": 13.998955212976623,
+      "average_share": 13.998955212976625,
       "threshold_percent": 5.0,
       "probability_strongest": 0.0,
       "probability_above_threshold": 1.0,
