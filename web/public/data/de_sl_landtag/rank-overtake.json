@@ -28,18 +28,18 @@
       "higher_share": 20.0,
       "lower_party_id": "dawum:party:4",
       "lower_party_name": "Grüne",
-      "lower_share": 9.000000000000002,
-      "gap_points": 10.999999999999998,
+      "lower_share": 9.0,
+      "gap_points": 11.0,
       "overtake_probability": 0.0
     },
     {
       "higher_party_id": "dawum:party:4",
       "higher_party_name": "Grüne",
-      "higher_share": 9.000000000000002,
+      "higher_share": 9.0,
       "lower_party_id": "dawum:party:5",
       "lower_party_name": "Linke",
       "lower_share": 6.0,
-      "gap_points": 3.0000000000000018,
+      "gap_points": 3.0,
       "overtake_probability": 0.0525
     },
     {
