@@ -1,6 +1,6 @@
 {
   "parliament_id": "de_st_landtag",
-  "as_of": "2026-12-17",
+  "as_of": "2026-12-18",
   "parties": [
     {
       "parliament_id": "de_st_landtag",
@@ -33,7 +33,7 @@
       "parliament_id": "de_st_landtag",
       "party_id": "dawum:party:2",
       "party_name": "SPD",
-      "average_share": 8.940770689424646,
+      "average_share": 8.940770689424644,
       "n_surveys": 16,
       "swing": null,
       "trend_share": 9.0
@@ -42,7 +42,7 @@
       "parliament_id": "de_st_landtag",
       "party_id": "dawum:party:4",
       "party_name": "Grüne",
-      "average_share": 7.866565293137992,
+      "average_share": 7.866565293137991,
       "n_surveys": 16,
       "swing": null,
       "trend_share": 8.0
