@@ -3,13 +3,13 @@
   "n_simulations": 200,
   "n_deadlock": 0,
   "mean_seats": {
-    "dawum:party:1": 142.415,
-    "dawum:party:2": 101.03,
+    "dawum:party:1": 142.345,
+    "dawum:party:2": 100.585,
     "dawum:party:23": 0.185,
-    "dawum:party:3": 5.03,
-    "dawum:party:4": 108.035,
-    "dawum:party:5": 73.395,
-    "dawum:party:7": 199.91,
+    "dawum:party:3": 4.635,
+    "dawum:party:4": 108.27,
+    "dawum:party:5": 73.745,
+    "dawum:party:7": 200.235,
     "dawum:party:8": 0.0,
     "de:sonstige": 0.0
   },
@@ -20,8 +20,8 @@
         "de:spd",
         "de:gruene"
       ],
-      "majority_probability": 0.99,
-      "n_majority": 198,
+      "majority_probability": 0.995,
+      "n_majority": 199,
       "n_simulations": 200
     },
     {
@@ -47,12 +47,12 @@
     },
     {
       "party_id": "de:cdu_csu",
-      "probability": 0.965,
+      "probability": 0.97,
       "n_simulations_considered": 200
     },
     {
       "party_id": "de:fdp",
-      "probability": 0.01,
+      "probability": 0.005,
       "n_simulations_considered": 200
     },
     {

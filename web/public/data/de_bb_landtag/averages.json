@@ -1,6 +1,6 @@
 {
   "parliament_id": "de_bb_landtag",
-  "as_of": "2026-12-18",
+  "as_of": "2026-12-19",
   "parties": [
     {
       "parliament_id": "de_bb_landtag",
@@ -24,7 +24,7 @@
       "parliament_id": "de_bb_landtag",
       "party_id": "dawum:party:101",
       "party_name": "CDU",
-      "average_share": 10.917862527714528,
+      "average_share": 10.917862527714526,
       "n_surveys": 5,
       "swing": null,
       "trend_share": 11.0
