@@ -3,14 +3,14 @@
   "n_simulations": 200,
   "n_deadlock": 0,
   "mean_seats": {
-    "dawum:party:101": 27.2,
+    "dawum:party:101": 27.88,
     "dawum:party:18": 0.605,
-    "dawum:party:2": 16.885,
-    "dawum:party:23": 1.245,
+    "dawum:party:2": 15.645,
+    "dawum:party:23": 1.13,
     "dawum:party:3": 0.035,
-    "dawum:party:4": 23.69,
-    "dawum:party:5": 33.73,
-    "dawum:party:7": 26.61,
+    "dawum:party:4": 21.91,
+    "dawum:party:5": 35.1,
+    "dawum:party:7": 27.695,
     "de:sonstige": 0.0
   },
   "coalition_probabilities": [
@@ -20,8 +20,8 @@
         "de:gruene",
         "de:linke"
       ],
-      "majority_probability": 0.99,
-      "n_majority": 198,
+      "majority_probability": 0.98,
+      "n_majority": 196,
       "n_simulations": 200
     },
     {
@@ -30,19 +30,8 @@
         "de:spd",
         "de:gruene"
       ],
-      "majority_probability": 0.775,
-      "n_majority": 155,
-      "n_simulations": 200
-    },
-    {
-      "parties": [
-        "de:cdu",
-        "de:spd",
-        "de:bsw",
-        "de:gruene"
-      ],
-      "majority_probability": 0.115,
-      "n_majority": 23,
+      "majority_probability": 0.52,
+      "n_majority": 104,
       "n_simulations": 200
     },
     {
@@ -63,12 +52,27 @@
     },
     {
       "party_id": "de:spd",
-      "probability": 0.94,
+      "probability": 0.975,
       "n_simulations_considered": 200
     },
     {
       "party_id": "de:linke",
-      "probability": 0.08,
+      "probability": 0.31,
+      "n_simulations_considered": 200
+    },
+    {
+      "party_id": "de:bsw",
+      "probability": 0.005,
+      "n_simulations_considered": 200
+    },
+    {
+      "party_id": "de:fdp",
+      "probability": 0.005,
+      "n_simulations_considered": 200
+    },
+    {
+      "party_id": "de:volt",
+      "probability": 0.005,
       "n_simulations_considered": 200
     },
     {
@@ -77,22 +81,7 @@
       "n_simulations_considered": 200
     },
     {
-      "party_id": "de:bsw",
-      "probability": 0.0,
-      "n_simulations_considered": 200
-    },
-    {
       "party_id": "de:cdu",
-      "probability": 0.0,
-      "n_simulations_considered": 200
-    },
-    {
-      "party_id": "de:fdp",
-      "probability": 0.0,
-      "n_simulations_considered": 200
-    },
-    {
-      "party_id": "de:volt",
       "probability": 0.0,
       "n_simulations_considered": 200
     }

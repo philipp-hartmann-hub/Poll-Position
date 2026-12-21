@@ -7,25 +7,25 @@
     {
       "party_id": "dawum:party:5",
       "party_name": "Linke",
-      "average_share": 22.684934132949415,
+      "average_share": 23.56623089754249,
       "threshold_percent": 5.0,
-      "probability_strongest": 0.96,
+      "probability_strongest": 0.975,
       "probability_above_threshold": 1.0,
-      "probability_indispensable": 0.0925
+      "probability_indispensable": 0.335
     },
     {
       "party_id": "dawum:party:101",
       "party_name": "CDU",
-      "average_share": 18.358665374317496,
+      "average_share": 18.788458394421607,
       "threshold_percent": 5.0,
-      "probability_strongest": 0.03,
+      "probability_strongest": 0.0175,
       "probability_above_threshold": 1.0,
       "probability_indispensable": 0.0
     },
     {
       "party_id": "dawum:party:7",
       "party_name": "AfD",
-      "average_share": 17.924702263733234,
+      "average_share": 18.64531743571055,
       "threshold_percent": 5.0,
       "probability_strongest": 0.0075,
       "probability_above_threshold": 1.0,
@@ -34,38 +34,38 @@
     {
       "party_id": "dawum:party:4",
       "party_name": "Grüne",
-      "average_share": 15.85022412155533,
+      "average_share": 14.610288865874288,
       "threshold_percent": 5.0,
-      "probability_strongest": 0.0025,
+      "probability_strongest": 0.0,
       "probability_above_threshold": 1.0,
       "probability_indispensable": 0.995
     },
     {
       "party_id": "dawum:party:2",
       "party_name": "SPD",
-      "average_share": 11.275717041909036,
+      "average_share": 10.420790053276734,
       "threshold_percent": 5.0,
       "probability_strongest": 0.0,
       "probability_above_threshold": 1.0,
-      "probability_indispensable": 0.945
+      "probability_indispensable": 0.965
     },
     {
       "party_id": "dawum:party:23",
       "party_name": "BSW",
-      "average_share": 4.0586935099502215,
+      "average_share": 4.019359814416207,
       "threshold_percent": 5.0,
       "probability_strongest": 0.0,
-      "probability_above_threshold": 0.18,
-      "probability_indispensable": 0.0
+      "probability_above_threshold": 0.165,
+      "probability_indispensable": 0.0075
     },
     {
       "party_id": "dawum:party:3",
       "party_name": "FDP",
-      "average_share": 2.997520570471655,
+      "average_share": 2.9992259677100694,
       "threshold_percent": 5.0,
       "probability_strongest": 0.0,
       "probability_above_threshold": 0.0375,
-      "probability_indispensable": 0.0
+      "probability_indispensable": 0.005
     },
     {
       "party_id": "dawum:party:18",
@@ -74,7 +74,7 @@
       "threshold_percent": 5.0,
       "probability_strongest": 0.0,
       "probability_above_threshold": 0.0775,
-      "probability_indispensable": 0.0025
+      "probability_indispensable": 0.0075
     }
   ],
   "current_government_majority_probability": 0.0,

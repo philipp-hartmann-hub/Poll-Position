@@ -1,9 +1,61 @@
 {
   "parliament_id": "de_be_abgeordnetenhaus",
-  "total": 159,
+  "total": 160,
   "limit": 20,
   "offset": 0,
   "surveys": [
+    {
+      "id": "dawum:survey:4416",
+      "institute_id": "dawum:institute:16",
+      "institute_name": "Civey",
+      "field_date_from": "2026-12-03",
+      "field_date_to": "2026-12-12",
+      "publication_date": "2026-12-20",
+      "sample_size": 2500,
+      "source_url": "https://dawum.de/",
+      "results": [
+        {
+          "party_id": "dawum:party:5",
+          "party_name": "Linke",
+          "share": 24.0
+        },
+        {
+          "party_id": "dawum:party:101",
+          "party_name": "CDU",
+          "share": 19.0
+        },
+        {
+          "party_id": "dawum:party:7",
+          "party_name": "AfD",
+          "share": 19.0
+        },
+        {
+          "party_id": "dawum:party:4",
+          "party_name": "Grüne",
+          "share": 14.0
+        },
+        {
+          "party_id": "dawum:party:2",
+          "party_name": "SPD",
+          "share": 10.0
+        },
+        {
+          "party_id": "de:sonstige",
+          "party_name": "Sonstige",
+          "share": 7.0
+        },
+        {
+          "party_id": "dawum:party:23",
+          "party_name": "BSW",
+          "share": 4.0
+        },
+        {
+          "party_id": "dawum:party:3",
+          "party_name": "FDP",
+          "share": 3.0
+        }
+      ]
+    },
     {
       "id": "dawum:survey:4397",
       "institute_id": "dawum:institute:1",
@@ -20,13 +72,13 @@
           "share": 23.0
         },
         {
-          "party_id": "dawum:party:7",
-          "party_name": "AfD",
+          "party_id": "dawum:party:101",
+          "party_name": "CDU",
           "share": 18.0
         },
         {
-          "party_id": "dawum:party:101",
-          "party_name": "CDU",
+          "party_id": "dawum:party:7",
+          "party_name": "AfD",
           "share": 18.0
         },
         {
@@ -322,13 +374,13 @@
       "source_url": "https://dawum.de/",
       "results": [
         {
-          "party_id": "dawum:party:101",
-          "party_name": "CDU",
+          "party_id": "dawum:party:5",
+          "party_name": "Linke",
           "share": 20.0
         },
         {
-          "party_id": "dawum:party:5",
-          "party_name": "Linke",
+          "party_id": "dawum:party:101",
+          "party_name": "CDU",
           "share": 20.0
         },
         {
@@ -483,13 +535,13 @@
           "share": 18.0
         },
         {
-          "party_id": "dawum:party:2",
-          "party_name": "SPD",
+          "party_id": "dawum:party:4",
+          "party_name": "Grüne",
           "share": 15.0
         },
         {
-          "party_id": "dawum:party:4",
-          "party_name": "Grüne",
+          "party_id": "dawum:party:2",
+          "party_name": "SPD",
           "share": 15.0
         },
         {
@@ -624,13 +676,13 @@
           "share": 22.0
         },
         {
-          "party_id": "dawum:party:7",
-          "party_name": "AfD",
+          "party_id": "dawum:party:101",
+          "party_name": "CDU",
           "share": 18.0
         },
         {
-          "party_id": "dawum:party:101",
-          "party_name": "CDU",
+          "party_id": "dawum:party:7",
+          "party_name": "AfD",
           "share": 18.0
         },
         {
@@ -961,61 +1013,9 @@
           "share": 7.0
         },
         {
-          "party_id": "dawum:party:23",
-          "party_name": "BSW",
-          "share": 3.0
-        },
-        {
           "party_id": "dawum:party:3",
           "party_name": "FDP",
           "share": 3.0
-        }
-      ]
-    },
-    {
-      "id": "dawum:survey:4206",
-      "institute_id": "dawum:institute:16",
-      "institute_name": "Civey",
-      "field_date_from": "2026-05-28",
-      "field_date_to": "2026-06-11",
-      "publication_date": "2026-06-15",
-      "sample_size": 3000,
-      "source_url": "https://dawum.de/",
-      "results": [
-        {
-          "party_id": "dawum:party:101",
-          "party_name": "CDU",
-          "share": 22.0
-        },
-        {
-          "party_id": "dawum:party:7",
-          "party_name": "AfD",
-          "share": 18.0
-        },
-        {
-          "party_id": "dawum:party:4",
-          "party_name": "Grüne",
-          "share": 17.0
-        },
-        {
-          "party_id": "dawum:party:5",
-          "party_name": "Linke",
-          "share": 15.0
-        },
-        {
-          "party_id": "dawum:party:2",
-          "party_name": "SPD",
-          "share": 14.0
-        },
-        {
-          "party_id": "de:sonstige",
-          "party_name": "Sonstige",
-          "share": 7.0
-        },
-        {
-          "party_id": "dawum:party:3",
-          "party_name": "FDP",
-          "share": 4.0
         },
         {
           "party_id": "dawum:party:23",
