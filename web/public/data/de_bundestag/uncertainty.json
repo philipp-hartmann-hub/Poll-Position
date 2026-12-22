@@ -3,13 +3,13 @@
   "n_simulations": 200,
   "n_deadlock": 0,
   "mean_seats": {
-    "dawum:party:1": 142.475,
-    "dawum:party:2": 101.035,
+    "dawum:party:1": 142.695,
+    "dawum:party:2": 101.62,
     "dawum:party:23": 0.185,
     "dawum:party:3": 4.405,
-    "dawum:party:4": 107.485,
-    "dawum:party:5": 73.68,
-    "dawum:party:7": 200.735,
+    "dawum:party:4": 106.84,
+    "dawum:party:5": 73.125,
+    "dawum:party:7": 201.13,
     "dawum:party:8": 0.0,
     "de:sonstige": 0.0
   },
