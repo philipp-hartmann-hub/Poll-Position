@@ -2,16 +2,16 @@
   "parliament_id": "de_bundestag",
   "total_seats": 630,
   "seats": {
-    "dawum:party:7": 203,
+    "dawum:party:7": 202,
     "dawum:party:1": 144,
-    "dawum:party:4": 108,
+    "dawum:party:4": 109,
     "dawum:party:2": 102,
     "dawum:party:5": 73
   },
   "seats_by_name": {
-    "AfD": 203,
+    "AfD": 202,
     "CDU/CSU": 144,
-    "Grüne": 108,
+    "Grüne": 109,
     "SPD": 102,
     "Linke": 73
   },
