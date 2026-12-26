@@ -8,38 +8,38 @@
       "higher_share": 36.487428358716045,
       "lower_party_id": "dawum:party:7",
       "lower_party_name": "AfD",
-      "lower_share": 19.925181057848743,
-      "gap_points": 16.562247300867302,
+      "lower_share": 19.925181057848746,
+      "gap_points": 16.5622473008673,
       "overtake_probability": 0.0
     },
     {
       "higher_party_id": "dawum:party:7",
       "higher_party_name": "AfD",
-      "higher_share": 19.925181057848743,
+      "higher_share": 19.925181057848746,
       "lower_party_id": "dawum:party:4",
       "lower_party_name": "Grüne",
-      "lower_share": 13.97156662204366,
-      "gap_points": 5.953614435805083,
+      "lower_share": 13.971566622043659,
+      "gap_points": 5.953614435805088,
       "overtake_probability": 0.005
     },
     {
       "higher_party_id": "dawum:party:4",
       "higher_party_name": "Grüne",
-      "higher_share": 13.97156662204366,
+      "higher_share": 13.971566622043659,
       "lower_party_id": "dawum:party:8",
       "lower_party_name": "Freie Wähler",
-      "lower_share": 10.318256223259034,
-      "gap_points": 3.653310398784626,
+      "lower_share": 10.318256223259036,
+      "gap_points": 3.6533103987846225,
       "overtake_probability": 0.0325
     },
     {
       "higher_party_id": "dawum:party:8",
       "higher_party_name": "Freie Wähler",
-      "higher_share": 10.318256223259034,
+      "higher_share": 10.318256223259036,
       "lower_party_id": "dawum:party:2",
       "lower_party_name": "SPD",
       "lower_share": 6.962316502525729,
-      "gap_points": 3.3559397207333053,
+      "gap_points": 3.355939720733307,
       "overtake_probability": 0.0275
     },
     {
