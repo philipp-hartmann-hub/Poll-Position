@@ -3,15 +3,15 @@
   "total_seats": 120,
   "seats": {
     "dawum:party:4": 41,
-    "dawum:party:101": 31,
-    "dawum:party:7": 31,
+    "dawum:party:101": 32,
+    "dawum:party:7": 30,
     "dawum:party:2": 9,
     "dawum:party:5": 8
   },
   "seats_by_name": {
     "Grüne": 41,
-    "CDU": 31,
-    "AfD": 31,
+    "CDU": 32,
+    "AfD": 30,
     "SPD": 9,
     "Linke": 8
   },

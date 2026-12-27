@@ -1,12 +1,12 @@
 {
   "parliament_id": "de_be_abgeordnetenhaus",
-  "as_of": "2026-12-26",
+  "as_of": "2026-12-27",
   "parties": [
     {
       "parliament_id": "de_be_abgeordnetenhaus",
       "party_id": "dawum:party:5",
       "party_name": "Linke",
-      "average_share": 23.56623089754249,
+      "average_share": 23.566230897542493,
       "n_surveys": 31,
       "swing": null,
       "trend_share": 23.832290265921625
@@ -15,7 +15,7 @@
       "parliament_id": "de_be_abgeordnetenhaus",
       "party_id": "dawum:party:101",
       "party_name": "CDU",
-      "average_share": 18.788458394421607,
+      "average_share": 18.78845839442161,
       "n_surveys": 31,
       "swing": null,
       "trend_share": 18.83229026592162
@@ -24,7 +24,7 @@
       "parliament_id": "de_be_abgeordnetenhaus",
       "party_id": "dawum:party:7",
       "party_name": "AfD",
-      "average_share": 18.645317435710552,
+      "average_share": 18.645317435710556,
       "n_surveys": 31,
       "swing": null,
       "trend_share": 18.83229026592162
@@ -33,7 +33,7 @@
       "parliament_id": "de_be_abgeordnetenhaus",
       "party_id": "dawum:party:4",
       "party_name": "Grüne",
-      "average_share": 14.610288865874287,
+      "average_share": 14.610288865874288,
       "n_surveys": 31,
       "swing": null,
       "trend_share": 14.335419468156756
@@ -42,7 +42,7 @@
       "parliament_id": "de_be_abgeordnetenhaus",
       "party_id": "dawum:party:2",
       "party_name": "SPD",
-      "average_share": 10.420790053276734,
+      "average_share": 10.420790053276736,
       "n_surveys": 31,
       "swing": null,
       "trend_share": 10.167709734078377
@@ -51,7 +51,7 @@
       "parliament_id": "de_be_abgeordnetenhaus",
       "party_id": "dawum:party:23",
       "party_name": "BSW",
-      "average_share": 4.019359814416207,
+      "average_share": 4.019359814416208,
       "n_surveys": 31,
       "swing": null,
       "trend_share": 4.0
@@ -78,9 +78,9 @@
       "parliament_id": "de_be_abgeordnetenhaus",
       "party_id": "de:sonstige",
       "party_name": "Sonstige",
-      "average_share": 6.989790099747418,
+      "average_share": 6.989790099747419,
       "n_surveys": 31,
-      "swing": 1.389790099747418,
+      "swing": 1.3897900997474197,
       "trend_share": 7.0
     }
   ]
