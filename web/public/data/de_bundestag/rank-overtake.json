@@ -5,11 +5,11 @@
     {
       "higher_party_id": "dawum:party:7",
       "higher_party_name": "AfD",
-      "higher_share": 28.040785674428516,
+      "higher_share": 28.040785674428513,
       "lower_party_id": "dawum:party:1",
       "lower_party_name": "CDU/CSU",
       "lower_share": 19.972887533862785,
-      "gap_points": 8.067898140565731,
+      "gap_points": 8.067898140565728,
       "overtake_probability": 0.0
     },
     {
@@ -18,38 +18,38 @@
       "higher_share": 19.972887533862785,
       "lower_party_id": "dawum:party:4",
       "lower_party_name": "Grüne",
-      "lower_share": 15.054927687111952,
-      "gap_points": 4.917959846750833,
+      "lower_share": 15.05492768711195,
+      "gap_points": 4.9179598467508345,
       "overtake_probability": 0.0125
     },
     {
       "higher_party_id": "dawum:party:4",
       "higher_party_name": "Grüne",
-      "higher_share": 15.054927687111952,
+      "higher_share": 15.05492768711195,
       "lower_party_id": "dawum:party:2",
       "lower_party_name": "SPD",
-      "lower_share": 14.156534623816702,
+      "lower_share": 14.1565346238167,
       "gap_points": 0.8983930632952504,
       "overtake_probability": 0.33
     },
     {
       "higher_party_id": "dawum:party:2",
       "higher_party_name": "SPD",
-      "higher_share": 14.156534623816702,
+      "higher_share": 14.1565346238167,
       "lower_party_id": "dawum:party:5",
       "lower_party_name": "Linke",
-      "lower_share": 10.117979645397282,
-      "gap_points": 4.03855497841942,
+      "lower_share": 10.117979645397284,
+      "gap_points": 4.038554978419416,
       "overtake_probability": 0.02
     },
     {
       "higher_party_id": "dawum:party:5",
       "higher_party_name": "Linke",
-      "higher_share": 10.117979645397282,
+      "higher_share": 10.117979645397284,
       "lower_party_id": "dawum:party:3",
       "lower_party_name": "FDP",
       "lower_share": 3.791685523067339,
-      "gap_points": 6.326294122329943,
+      "gap_points": 6.326294122329945,
       "overtake_probability": 0.0
     },
     {

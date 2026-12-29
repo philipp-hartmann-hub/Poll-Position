@@ -1,12 +1,12 @@
 {
   "parliament_id": "de_bundestag",
-  "as_of": "2026-12-28",
+  "as_of": "2026-12-29",
   "parties": [
     {
       "parliament_id": "de_bundestag",
       "party_id": "dawum:party:7",
       "party_name": "AfD",
-      "average_share": 28.040785674428516,
+      "average_share": 28.040785674428513,
       "n_surveys": 245,
       "swing": null,
       "trend_share": 28.475591319351626
@@ -24,7 +24,7 @@
       "parliament_id": "de_bundestag",
       "party_id": "dawum:party:4",
       "party_name": "Grüne",
-      "average_share": 15.054927687111952,
+      "average_share": 15.05492768711195,
       "n_surveys": 245,
       "swing": null,
       "trend_share": 14.877304755212275
@@ -33,7 +33,7 @@
       "parliament_id": "de_bundestag",
       "party_id": "dawum:party:2",
       "party_name": "SPD",
-      "average_share": 14.156534623816702,
+      "average_share": 14.1565346238167,
       "n_surveys": 245,
       "swing": null,
       "trend_share": 14.448188991544178
@@ -42,7 +42,7 @@
       "parliament_id": "de_bundestag",
       "party_id": "dawum:party:5",
       "party_name": "Linke",
-      "average_share": 10.117979645397282,
+      "average_share": 10.117979645397284,
       "n_surveys": 245,
       "swing": null,
       "trend_share": 10.02671711435998
@@ -78,9 +78,9 @@
       "parliament_id": "de_bundestag",
       "party_id": "de:sonstige",
       "party_name": "Sonstige",
-      "average_share": 6.916162545071741,
+      "average_share": 6.9161625450717406,
       "n_surveys": 245,
-      "swing": -6.783837454928258,
+      "swing": -6.783837454928259,
       "trend_share": 6.8420544270022345
     }
   ]
