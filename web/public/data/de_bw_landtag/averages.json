@@ -1,6 +1,6 @@
 {
   "parliament_id": "de_bw_landtag",
-  "as_of": "2026-12-29",
+  "as_of": "2026-12-30",
   "parties": [
     {
       "parliament_id": "de_bw_landtag",
@@ -15,7 +15,7 @@
       "parliament_id": "de_bw_landtag",
       "party_id": "dawum:party:101",
       "party_name": "CDU",
-      "average_share": 23.95816306875887,
+      "average_share": 23.958163068758875,
       "n_surveys": 10,
       "swing": null,
       "trend_share": 24.0
@@ -24,7 +24,7 @@
       "parliament_id": "de_bw_landtag",
       "party_id": "dawum:party:7",
       "party_name": "AfD",
-      "average_share": 22.999984928392855,
+      "average_share": 22.99998492839286,
       "n_surveys": 10,
       "swing": null,
       "trend_share": 23.0
@@ -33,7 +33,7 @@
       "parliament_id": "de_bw_landtag",
       "party_id": "dawum:party:2",
       "party_name": "SPD",
-      "average_share": 6.999996973287035,
+      "average_share": 6.999996973287036,
       "n_surveys": 10,
       "swing": null,
       "trend_share": 7.0
@@ -42,7 +42,7 @@
       "parliament_id": "de_bw_landtag",
       "party_id": "dawum:party:5",
       "party_name": "Linke",
-      "average_share": 5.999996287443951,
+      "average_share": 5.999996287443952,
       "n_surveys": 10,
       "swing": null,
       "trend_share": 6.0
@@ -60,7 +60,7 @@
       "parliament_id": "de_bw_landtag",
       "party_id": "dawum:party:23",
       "party_name": "BSW",
-      "average_share": 2.9999999999999996,
+      "average_share": 3.0,
       "n_surveys": 2,
       "swing": null,
       "trend_share": 3.0

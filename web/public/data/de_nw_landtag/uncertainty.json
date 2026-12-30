@@ -3,13 +3,13 @@
   "n_simulations": 200,
   "n_deadlock": 0,
   "mean_seats": {
-    "dawum:party:101": 59.855,
-    "dawum:party:2": 32.825,
-    "dawum:party:23": 0.51,
-    "dawum:party:3": 0.44,
-    "dawum:party:4": 34.19,
-    "dawum:party:5": 15.035,
-    "dawum:party:7": 38.145,
+    "dawum:party:101": 56.505,
+    "dawum:party:2": 30.08,
+    "dawum:party:23": 0.5,
+    "dawum:party:3": 0.265,
+    "dawum:party:4": 35.34,
+    "dawum:party:5": 13.77,
+    "dawum:party:7": 44.54,
     "de:sonstige": 0.0
   },
   "coalition_probabilities": [
@@ -18,17 +18,8 @@
         "de:cdu",
         "de:gruene"
       ],
-      "majority_probability": 0.805,
-      "n_majority": 161,
-      "n_simulations": 200
-    },
-    {
-      "parties": [
-        "de:cdu",
-        "de:spd"
-      ],
-      "majority_probability": 0.685,
-      "n_majority": 137,
+      "majority_probability": 0.585,
+      "n_majority": 117,
       "n_simulations": 200
     },
     {
@@ -37,28 +28,8 @@
         "de:spd",
         "de:gruene"
       ],
-      "majority_probability": 0.135,
-      "n_majority": 27,
-      "n_simulations": 200
-    },
-    {
-      "parties": [
-        "de:cdu",
-        "de:spd",
-        "de:bsw"
-      ],
-      "majority_probability": 0.045,
-      "n_majority": 9,
-      "n_simulations": 200
-    },
-    {
-      "parties": [
-        "de:cdu",
-        "de:fdp",
-        "de:gruene"
-      ],
-      "majority_probability": 0.035,
-      "n_majority": 7,
+      "majority_probability": 0.37,
+      "n_majority": 74,
       "n_simulations": 200
     },
     {
@@ -74,28 +45,28 @@
     {
       "parties": [
         "de:cdu",
-        "de:spd",
-        "de:fdp"
+        "de:fdp",
+        "de:gruene"
       ],
-      "majority_probability": 0.035,
-      "n_majority": 7,
+      "majority_probability": 0.025,
+      "n_majority": 5,
       "n_simulations": 200
     }
   ],
   "party_indispensability": [
     {
       "party_id": "de:cdu",
-      "probability": 0.95,
+      "probability": 0.99,
       "n_simulations_considered": 200
     },
     {
       "party_id": "de:gruene",
-      "probability": 0.235,
+      "probability": 0.79,
       "n_simulations_considered": 200
     },
     {
       "party_id": "de:spd",
-      "probability": 0.125,
+      "probability": 0.355,
       "n_simulations_considered": 200
     },
     {
@@ -134,6 +105,6 @@
     "de:gruene"
   ],
   "current_government_label": "CDU + Grüne",
-  "current_government_majority_probability": 0.805,
+  "current_government_majority_probability": 0.585,
   "current_government_missing_parties": []
 }

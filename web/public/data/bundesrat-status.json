@@ -234,21 +234,12 @@
       "default_government_label": "CDU + Grüne",
       "coalition_options": [
         {
-          "key": "de:cdu+de:spd",
-          "parties": [
-            "de:cdu",
-            "de:spd"
-          ],
-          "seats": 93,
-          "is_minimal_winning": true
-        },
-        {
           "key": "de:cdu+de:gruene",
           "parties": [
             "de:cdu",
             "de:gruene"
           ],
-          "seats": 95,
+          "seats": 92,
           "is_minimal_winning": true
         }
       ]

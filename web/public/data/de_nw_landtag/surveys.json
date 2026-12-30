@@ -1,9 +1,56 @@
 {
   "parliament_id": "de_nw_landtag",
-  "total": 100,
+  "total": 101,
   "limit": 20,
   "offset": 0,
   "surveys": [
+    {
+      "id": "dawum:survey:4421",
+      "institute_id": "dawum:institute:2",
+      "institute_name": "Forsa",
+      "field_date_from": "2026-12-09",
+      "field_date_to": "2026-12-16",
+      "publication_date": "2026-12-29",
+      "sample_size": 1505,
+      "source_url": "https://dawum.de/",
+      "results": [
+        {
+          "party_id": "dawum:party:101",
+          "party_name": "CDU",
+          "share": 28.0
+        },
+        {
+          "party_id": "dawum:party:7",
+          "party_name": "AfD",
+          "share": 23.0
+        },
+        {
+          "party_id": "dawum:party:4",
+          "party_name": "Grüne",
+          "share": 18.0
+        },
+        {
+          "party_id": "dawum:party:2",
+          "party_name": "SPD",
+          "share": 15.0
+        },
+        {
+          "party_id": "dawum:party:5",
+          "party_name": "Linke",
+          "share": 7.0
+        },
+        {
+          "party_id": "de:sonstige",
+          "party_name": "Sonstige",
+          "share": 6.0
+        },
+        {
+          "party_id": "dawum:party:3",
+          "party_name": "FDP",
+          "share": 3.0
+        }
+      ]
+    },
     {
       "id": "dawum:survey:4382",
       "institute_id": "dawum:institute:1",
@@ -525,11 +572,6 @@
           "share": 7.0
         },
         {
-          "party_id": "dawum:party:3",
-          "party_name": "FDP",
-          "share": 3.0
-        },
-        {
           "party_id": "dawum:party:23",
           "party_name": "BSW",
           "share": 3.0
@@ -537,6 +579,11 @@
         {
           "party_id": "de:sonstige",
           "party_name": "Sonstige",
+          "share": 3.0
+        },
+        {
+          "party_id": "dawum:party:3",
+          "party_name": "FDP",
           "share": 3.0
         }
       ]
@@ -919,53 +966,6 @@
           "party_id": "de:sonstige",
           "party_name": "Sonstige",
           "share": 6.0
-        },
-        {
-          "party_id": "dawum:party:5",
-          "party_name": "Linke",
-          "share": 3.0
-        }
-      ]
-    },
-    {
-      "id": "dawum:survey:3048",
-      "institute_id": "dawum:institute:2",
-      "institute_name": "Forsa",
-      "field_date_from": "2023-05-29",
-      "field_date_to": "2023-06-07",
-      "publication_date": "2023-06-16",
-      "sample_size": 1506,
-      "source_url": "https://dawum.de/",
-      "results": [
-        {
-          "party_id": "dawum:party:101",
-          "party_name": "CDU",
-          "share": 37.0
-        },
-        {
-          "party_id": "dawum:party:2",
-          "party_name": "SPD",
-          "share": 21.0
-        },
-        {
-          "party_id": "dawum:party:4",
-          "party_name": "Grüne",
-          "share": 14.0
-        },
-        {
-          "party_id": "dawum:party:7",
-          "party_name": "AfD",
-          "share": 13.0
-        },
-        {
-          "party_id": "de:sonstige",
-          "party_name": "Sonstige",
-          "share": 7.0
-        },
-        {
-          "party_id": "dawum:party:3",
-          "party_name": "FDP",
-          "share": 5.0
         },
         {
           "party_id": "dawum:party:5",

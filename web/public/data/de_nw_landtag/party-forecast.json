@@ -7,55 +7,55 @@
     {
       "party_id": "dawum:party:101",
       "party_name": "CDU",
-      "average_share": 29.295786472508563,
+      "average_share": 28.223592358222337,
       "threshold_percent": 5.0,
-      "probability_strongest": 1.0,
+      "probability_strongest": 0.995,
       "probability_above_threshold": 1.0,
-      "probability_indispensable": 0.9475
+      "probability_indispensable": 0.995
     },
     {
       "party_id": "dawum:party:7",
       "party_name": "AfD",
-      "average_share": 18.686014270668647,
+      "average_share": 22.255607105782374,
       "threshold_percent": 5.0,
-      "probability_strongest": 0.0,
+      "probability_strongest": 0.005,
       "probability_above_threshold": 1.0,
       "probability_indispensable": 0.0
     },
     {
       "party_id": "dawum:party:4",
       "party_name": "Grüne",
-      "average_share": 16.88235968811675,
+      "average_share": 17.807147367039153,
       "threshold_percent": 5.0,
       "probability_strongest": 0.0,
       "probability_above_threshold": 1.0,
-      "probability_indispensable": 0.225
+      "probability_indispensable": 0.8025
     },
     {
       "party_id": "dawum:party:2",
       "party_name": "SPD",
-      "average_share": 16.23284515014674,
+      "average_share": 15.212731619207776,
       "threshold_percent": 5.0,
       "probability_strongest": 0.0,
       "probability_above_threshold": 1.0,
-      "probability_indispensable": 0.1475
+      "probability_indispensable": 0.3325
     },
     {
       "party_id": "dawum:party:5",
       "party_name": "Linke",
-      "average_share": 7.540934263025108,
+      "average_share": 7.093340044890958,
       "threshold_percent": 5.0,
       "probability_strongest": 0.0,
-      "probability_above_threshold": 0.98,
+      "probability_above_threshold": 0.96,
       "probability_indispensable": 0.0
     },
     {
       "party_id": "dawum:party:3",
       "party_name": "FDP",
-      "average_share": 3.1659742500241883,
+      "average_share": 3.028639420733609,
       "threshold_percent": 5.0,
       "probability_strongest": 0.0,
-      "probability_above_threshold": 0.0575,
+      "probability_above_threshold": 0.045,
       "probability_indispensable": 0.0
     },
     {
@@ -64,10 +64,10 @@
       "average_share": 3.0,
       "threshold_percent": 5.0,
       "probability_strongest": 0.0,
-      "probability_above_threshold": 0.025,
+      "probability_above_threshold": 0.0275,
       "probability_indispensable": 0.0
     }
   ],
-  "current_government_majority_probability": 0.7975,
+  "current_government_majority_probability": 0.6225,
   "current_government_missing_parties": []
 }
