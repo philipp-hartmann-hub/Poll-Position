@@ -5,21 +5,21 @@
     {
       "higher_party_id": "dawum:party:101",
       "higher_party_name": "CDU",
-      "higher_share": 28.223592358222337,
+      "higher_share": 28.22359235822233,
       "lower_party_id": "dawum:party:7",
       "lower_party_name": "AfD",
-      "lower_share": 22.255607105782374,
-      "gap_points": 5.967985252439963,
+      "lower_share": 22.25560710578237,
+      "gap_points": 5.967985252439959,
       "overtake_probability": 0.005
     },
     {
       "higher_party_id": "dawum:party:7",
       "higher_party_name": "AfD",
-      "higher_share": 22.255607105782374,
+      "higher_share": 22.25560710578237,
       "lower_party_id": "dawum:party:4",
       "lower_party_name": "Grüne",
       "lower_share": 17.807147367039153,
-      "gap_points": 4.448459738743221,
+      "gap_points": 4.448459738743217,
       "overtake_probability": 0.0425
     },
     {
@@ -28,28 +28,28 @@
       "higher_share": 17.807147367039153,
       "lower_party_id": "dawum:party:2",
       "lower_party_name": "SPD",
-      "lower_share": 15.212731619207776,
-      "gap_points": 2.594415747831377,
+      "lower_share": 15.212731619207775,
+      "gap_points": 2.5944157478313787,
       "overtake_probability": 0.14
     },
     {
       "higher_party_id": "dawum:party:2",
       "higher_party_name": "SPD",
-      "higher_share": 15.212731619207776,
+      "higher_share": 15.212731619207775,
       "lower_party_id": "dawum:party:5",
       "lower_party_name": "Linke",
-      "lower_share": 7.093340044890958,
+      "lower_share": 7.093340044890957,
       "gap_points": 8.119391574316818,
       "overtake_probability": 0.0
     },
     {
       "higher_party_id": "dawum:party:5",
       "higher_party_name": "Linke",
-      "higher_share": 7.093340044890958,
+      "higher_share": 7.093340044890957,
       "lower_party_id": "dawum:party:3",
       "lower_party_name": "FDP",
       "lower_share": 3.028639420733609,
-      "gap_points": 4.064700624157349,
+      "gap_points": 4.064700624157348,
       "overtake_probability": 0.0075
     },
     {

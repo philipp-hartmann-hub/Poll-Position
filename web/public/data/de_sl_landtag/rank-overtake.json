@@ -18,18 +18,18 @@
       "higher_share": 21.0,
       "lower_party_id": "dawum:party:101",
       "lower_party_name": "CDU",
-      "lower_share": 20.000000000000004,
-      "gap_points": 0.9999999999999964,
+      "lower_share": 20.0,
+      "gap_points": 1.0,
       "overtake_probability": 0.315
     },
     {
       "higher_party_id": "dawum:party:101",
       "higher_party_name": "CDU",
-      "higher_share": 20.000000000000004,
+      "higher_share": 20.0,
       "lower_party_id": "dawum:party:4",
       "lower_party_name": "Grüne",
       "lower_share": 9.0,
-      "gap_points": 11.000000000000004,
+      "gap_points": 11.0,
       "overtake_probability": 0.0
     },
     {
