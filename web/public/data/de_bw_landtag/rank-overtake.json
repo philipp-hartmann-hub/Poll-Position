@@ -8,18 +8,18 @@
       "higher_share": 30.95813264133932,
       "lower_party_id": "dawum:party:101",
       "lower_party_name": "CDU",
-      "lower_share": 23.95816306875887,
-      "gap_points": 6.999969572580447,
+      "lower_share": 23.958163068758875,
+      "gap_points": 6.999969572580444,
       "overtake_probability": 0.0
     },
     {
       "higher_party_id": "dawum:party:101",
       "higher_party_name": "CDU",
-      "higher_share": 23.95816306875887,
+      "higher_share": 23.958163068758875,
       "lower_party_id": "dawum:party:7",
       "lower_party_name": "AfD",
       "lower_share": 22.99998492839286,
-      "gap_points": 0.9581781403660123,
+      "gap_points": 0.9581781403660159,
       "overtake_probability": 0.3275
     },
     {
@@ -28,18 +28,18 @@
       "higher_share": 22.99998492839286,
       "lower_party_id": "dawum:party:2",
       "lower_party_name": "SPD",
-      "lower_share": 6.999996973287035,
+      "lower_share": 6.999996973287036,
       "gap_points": 15.999987955105823,
       "overtake_probability": 0.0
     },
     {
       "higher_party_id": "dawum:party:2",
       "higher_party_name": "SPD",
-      "higher_share": 6.999996973287035,
+      "higher_share": 6.999996973287036,
       "lower_party_id": "dawum:party:5",
       "lower_party_name": "Linke",
       "lower_share": 5.999996287443951,
-      "gap_points": 1.0000006858430845,
+      "gap_points": 1.0000006858430854,
       "overtake_probability": 0.29
     },
     {
@@ -48,18 +48,18 @@
       "higher_share": 5.999996287443951,
       "lower_party_id": "dawum:party:3",
       "lower_party_name": "FDP",
-      "lower_share": 4.0000051541344765,
-      "gap_points": 1.9999911333094742,
+      "lower_share": 4.000005154134477,
+      "gap_points": 1.9999911333094733,
       "overtake_probability": 0.1525
     },
     {
       "higher_party_id": "dawum:party:3",
       "higher_party_name": "FDP",
-      "higher_share": 4.0000051541344765,
+      "higher_share": 4.000005154134477,
       "lower_party_id": "dawum:party:23",
       "lower_party_name": "BSW",
       "lower_share": 3.0,
-      "gap_points": 1.0000051541344765,
+      "gap_points": 1.0000051541344774,
       "overtake_probability": 0.2675
     }
   ]

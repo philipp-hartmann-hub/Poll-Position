@@ -1,12 +1,12 @@
 {
   "parliament_id": "de_nw_landtag",
-  "as_of": "2026-12-31",
+  "as_of": "2027-01-01",
   "parties": [
     {
       "parliament_id": "de_nw_landtag",
       "party_id": "dawum:party:101",
       "party_name": "CDU",
-      "average_share": 28.22359235822233,
+      "average_share": 28.223592358222337,
       "n_surveys": 8,
       "swing": null,
       "trend_share": 28.000000000000004
@@ -15,7 +15,7 @@
       "parliament_id": "de_nw_landtag",
       "party_id": "dawum:party:7",
       "party_name": "AfD",
-      "average_share": 22.25560710578237,
+      "average_share": 22.255607105782374,
       "n_surveys": 8,
       "swing": null,
       "trend_share": 23.0

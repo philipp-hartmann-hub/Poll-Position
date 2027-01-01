@@ -1,12 +1,12 @@
 {
   "parliament_id": "de_by_landtag",
-  "as_of": "2026-12-31",
+  "as_of": "2027-01-01",
   "parties": [
     {
       "parliament_id": "de_by_landtag",
       "party_id": "dawum:party:102",
       "party_name": "CSU",
-      "average_share": 36.48742835871605,
+      "average_share": 36.487428358716045,
       "n_surveys": 16,
       "swing": null,
       "trend_share": 36.0
