@@ -38,18 +38,18 @@
       "higher_share": 6.999996973287036,
       "lower_party_id": "dawum:party:5",
       "lower_party_name": "Linke",
-      "lower_share": 5.999996287443951,
-      "gap_points": 1.0000006858430854,
+      "lower_share": 5.999996287443952,
+      "gap_points": 1.0000006858430845,
       "overtake_probability": 0.29
     },
     {
       "higher_party_id": "dawum:party:5",
       "higher_party_name": "Linke",
-      "higher_share": 5.999996287443951,
+      "higher_share": 5.999996287443952,
       "lower_party_id": "dawum:party:3",
       "lower_party_name": "FDP",
       "lower_share": 4.000005154134477,
-      "gap_points": 1.9999911333094733,
+      "gap_points": 1.9999911333094742,
       "overtake_probability": 0.1525
     },
     {

@@ -1,6 +1,6 @@
 {
   "parliament_id": "de_ni_landtag",
-  "as_of": "2027-01-01",
+  "as_of": "2027-01-02",
   "parties": [
     {
       "parliament_id": "de_ni_landtag",
@@ -15,7 +15,7 @@
       "parliament_id": "de_ni_landtag",
       "party_id": "dawum:party:101",
       "party_name": "CDU",
-      "average_share": 21.028404406924956,
+      "average_share": 21.02840440692496,
       "n_surveys": 4,
       "swing": null,
       "trend_share": 21.0
